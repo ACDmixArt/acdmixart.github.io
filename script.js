@@ -4421,6 +4421,71 @@ const products = [
       "images/products/brelocuri-laminate-personalizate-05.jpg"
     ]
   }
+  ,
+  {
+    id: 385,
+    nume: "Tort din cutiuțe Sonic & Shadow – Dominic",
+    categorie: "Torturi din cutiuțe",
+    pret: 7,
+    descriere: "Cutiuță de 7 lei cu 9 toppere decorative și topper central incluse. Opțional: suport +25 lei și luminițe +25 lei. Varianta cu dulciuri este 19 lei și include toppere, suport și luminițe.",
+    poze: [
+      "images/products/torturicutite1.jpg",
+      "images/products/torturicutite2.jpg",
+      "images/products/torturicutite3.jpg"
+    ]
+  },
+  {
+    id: 386,
+    nume: "Tort din cutiuțe Gabby's Dollhouse",
+    categorie: "Torturi din cutiuțe",
+    pret: 7,
+    descriere: "Cutiuță de 7 lei cu 9 toppere decorative și topper central incluse. Opțional: suport +25 lei și luminițe +25 lei. Varianta cu dulciuri este 19 lei și include toppere, suport și luminițe.",
+    poze: [
+      "images/products/tort-cutii-gabbys-dollhouse-1.jpg",
+      "images/products/tort-cutii-gabbys-dollhouse-2.jpg",
+      "images/products/tort-cutii-gabbys-dollhouse-3.jpg"
+    ]
+  },
+  {
+    id: 387,
+    nume: "Tort din cutiuțe GTA VI – Andrei",
+    categorie: "Torturi din cutiuțe",
+    pret: 7,
+    descriere: "Cutiuță de 7 lei cu 9 toppere decorative și topper central incluse. Opțional: suport +25 lei și luminițe +25 lei. Varianta cu dulciuri este 19 lei și include toppere, suport și luminițe.",
+    poze: [
+      "images/products/tort-cutii-gta-6-andrei-1.jpg",
+      "images/products/tort-cutii-gta-6-andrei-2.jpg",
+      "images/products/tort-cutii-gta-6-andrei-3.jpg"
+    ]
+  },
+  {
+    id: 388,
+    nume: "Tort din cutiuțe Minecraft – Patrick",
+    categorie: "Torturi din cutiuțe",
+    pret: 7,
+    descriere: "Cutiuță de 7 lei cu 9 toppere decorative și topper central incluse. Opțional: suport +25 lei și luminițe +25 lei. Varianta cu dulciuri este 19 lei și include toppere, suport și luminițe.",
+    poze: [
+      "images/products/tort-cutii-minecraft-patrick-1.jpg",
+      "images/products/tort-cutii-minecraft-patrick-2.jpg",
+      "images/products/tort-cutii-minecraft-patrick-3.jpg"
+    ]
+  },
+  {
+    id: 389,
+    nume: "Tort din cutiuțe FC Barcelona – Nicholas",
+    categorie: "Torturi din cutiuțe",
+    pret: 7,
+    descriere: "Cutiuță de 7 lei cu 9 toppere decorative și topper central incluse. Opțional: suport +25 lei și luminițe +25 lei. Varianta cu dulciuri este 19 lei și include toppere, suport și luminițe.",
+    poze: [
+      "images/products/tort-cutii-barcelona-nicholas-1.jpg",
+      "images/products/tort-cutii-barcelona-nicholas-2.jpg",
+      "images/products/tort-cutii-barcelona-nicholas-3.jpg",
+      "images/products/tort-cutii-barcelona-nicholas-4.jpg",
+      "images/products/tort-cutii-barcelona-nicholas-5.jpg",
+      "images/products/tort-cutii-barcelona-nicholas-6.jpg",
+      "images/products/tort-cutii-barcelona-nicholas-7.jpg"
+    ]
+  }
 ];
 
 // Preț de bază și opțiuni pentru mărturiile magnetice standard.
