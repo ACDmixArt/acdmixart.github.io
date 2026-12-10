@@ -2828,18 +2828,7 @@ const products = [
       "images/products/kevinpahar2.jpg"
     ]
   },
-  {
-    id: 259,
-    nume: "Mini carte de colorat",
-    categorie: "Torturi din cutiuțe",
-    pret: 4,
-    poze: [
-      "images/products/coc.jpg",
-      "images/products/coc1.jpg",
-      "images/products/coc2.jpg",
-      "images/products/coc3.jpg"
-    ]
-  },
+  
   {
     id: 260,
     nume: "Caserolă personalizată",
@@ -4522,7 +4511,20 @@ const products = [
       "images/products/mini-carticica-masha-ursul-denisa.jpg",
       "images/products/mini-carticica-masha-ursul-interior.jpg"
     ]
-  },
+  },,
+
+  {
+    id: 259,
+    nume: "Mini carte de colorat",
+    categorie: "Torturi din cutiuțe",
+    pret: 4,
+    poze: [
+      "images/products/coc.jpg",
+      "images/products/coc1.jpg",
+      "images/products/coc2.jpg",
+      "images/products/coc3.jpg"
+    ]
+  }
 ];
 
 // Preț de bază și opțiuni pentru mărturiile magnetice standard.
