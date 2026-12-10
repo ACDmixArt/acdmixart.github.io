@@ -4498,6 +4498,18 @@ const products = [
       "images/products/tort-cutii-gabbys-dollhouse-2(1).jpg",
       "images/products/tort-cutii-gabbys-dollhouse-3(1).jpg"
     ]
+  },,
+
+  {
+    id: 391,
+    nume: "Mini cărticică de colorat – Super 3",
+    categorie: "Torturi din cutiuțe",
+    pret: 4,
+    descriere: "Mini cărticică de colorat personalizată.",
+    poze: [
+      "images/products/mini-carticica-super-3-ava-1.jpg",
+      "images/products/mini-carticica-super-3-ava-2.jpg"
+    ]
   },
 ];
 
