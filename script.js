@@ -4510,6 +4510,18 @@ const products = [
       "images/products/mini-carticica-super-3-ava-1.jpg",
       "images/products/mini-carticica-super-3-ava-2.jpg"
     ]
+  },,
+
+  {
+    id: 392,
+    nume: "Mini cărticică de colorat – Masha și Ursul",
+    categorie: "Torturi din cutiuțe",
+    pret: 4,
+    descriere: "Mini cărticică de colorat personalizată, cu tematica Masha și Ursul.",
+    poze: [
+      "images/products/mini-carticica-masha-ursul-denisa.jpg",
+      "images/products/mini-carticica-masha-ursul-interior.jpg"
+    ]
   },
 ];
 
