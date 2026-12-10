@@ -4511,7 +4511,7 @@ const products = [
       "images/products/mini-carticica-masha-ursul-denisa.jpg",
       "images/products/mini-carticica-masha-ursul-interior.jpg"
     ]
-  },,
+  },
 
   {
     id: 259,
@@ -4536,7 +4536,7 @@ const products = [
       "images/products/cutie-personalizata-creioane-gabbys-dollhouse-1.jpg",
       "images/products/cutie-personalizata-creioane-gabbys-dollhouse-2.jpg"
     ]
-  },,
+  },
 
   {
     id: 394,
