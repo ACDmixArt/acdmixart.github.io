@@ -4485,7 +4485,20 @@ const products = [
       "images/products/tort-cutii-barcelona-nicholas-6.jpg",
       "images/products/tort-cutii-barcelona-nicholas-7.jpg"
     ]
-  }
+  },
+
+  {
+    id: 390,
+    nume: "Tort din cutiuțe Gabby’s Dollhouse",
+    categorie: "Torturi din cutiuțe",
+    pret: 7,
+    descriere: "Cutiuță cu 9 toppere decorative și topper central incluse. Opțional: suport +25 lei și luminițe +25 lei. Varianta cu dulciuri este 19 lei și include toppere, suport și luminițe.",
+    poze: [
+      "images/products/tort-cutii-gabbys-dollhouse-1(1).jpg",
+      "images/products/tort-cutii-gabbys-dollhouse-2(1).jpg",
+      "images/products/tort-cutii-gabbys-dollhouse-3(1).jpg"
+    ]
+  },
 ];
 
 // Preț de bază și opțiuni pentru mărturiile magnetice standard.
