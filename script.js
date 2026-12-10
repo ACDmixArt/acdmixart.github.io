@@ -4536,6 +4536,18 @@ const products = [
       "images/products/cutie-personalizata-creioane-gabbys-dollhouse-1.jpg",
       "images/products/cutie-personalizata-creioane-gabbys-dollhouse-2.jpg"
     ]
+  },,
+
+  {
+    id: 394,
+    nume: "Punguță cu creioane colorate – personalizată cu sticker",
+    categorie: "Torturi din cutiuțe",
+    pret: 4,
+    descriere: "Punguță cu creioane colorate, cartonaș personalizat cu nume și vârstă și sticker decorativ cu personajul preferat. O mică atenție colorată, ideală pentru aniversări și petreceri pentru copii.",
+    poze: [
+      "images/products/punguta-creioane-colorate-cartonas-sticker-spiderman-1.jpg",
+      "images/products/punguta-creioane-colorate-cartonas-sticker-spiderman-2.jpg"
+    ]
   },
 ];
 
