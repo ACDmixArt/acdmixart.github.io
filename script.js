@@ -4524,7 +4524,19 @@ const products = [
       "images/products/coc2.jpg",
       "images/products/coc3.jpg"
     ]
-  }
+  },
+
+  {
+    id: 393,
+    nume: "Cutie personalizată cu creioane colorate – Gabby’s Dollhouse",
+    categorie: "Torturi din cutiuțe",
+    pret: 5,
+    descriere: "Cutie personalizată cu creioane colorate.",
+    poze: [
+      "images/products/cutie-personalizata-creioane-gabbys-dollhouse-1.jpg",
+      "images/products/cutie-personalizata-creioane-gabbys-dollhouse-2.jpg"
+    ]
+  },
 ];
 
 // Preț de bază și opțiuni pentru mărturiile magnetice standard.
