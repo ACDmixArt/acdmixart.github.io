@@ -2831,8 +2831,8 @@ const products = [
   {
     id: 259,
     nume: "Mini carte de colorat",
-    categorie: "Party",
-    pret: 5,
+    categorie: "Torturi din cutiuțe",
+    pret: 4,
     poze: [
       "images/products/coc.jpg",
       "images/products/coc1.jpg",
