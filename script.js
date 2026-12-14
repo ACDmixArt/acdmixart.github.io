@@ -5843,7 +5843,16 @@ function openAgendaCustomizer(productId, quantity = 1) {
   const addButton = document.getElementById("addPackageToCart");
   if (!list || !totalEl || !countEl || !addButton) return;
 
-  function selectedPackageItems() {
+  const modal = document.getElementById("packageBuilderModal");
+  const openModalButton = document.getElementById("openPackageBuilder");
+  const closeModalButton = document.getElementById("closePackageBuilder");
+  const closeModal = () => { if (modal) modal.hidden = true; };
+  if (openModalButton && modal) openModalButton.addEventListener("click", () => { modal.hidden = false; });
+  if (closeModalButton) closeModalButton.addEventListener("click", closeModal);
+  if (modal) modal.querySelector("[data-close-package-builder]")?.addEventListener("click", closeModal);
+  document.addEventListener("keydown", event => { if (event.key === "Escape") closeModal(); });
+
+    function selectedPackageItems() {
     return [...list.querySelectorAll('input[type="checkbox"][data-package-item]:checked')].map(input => {
       const row = input.closest(".package-option");
       const quantityInput = row?.querySelector(".package-quantity");
@@ -5886,6 +5895,7 @@ function openAgendaCustomizer(productId, quantity = 1) {
     }));
     renderCart();
     openCart();
+    closeModal();
   });
 
   updatePackageSummary();
