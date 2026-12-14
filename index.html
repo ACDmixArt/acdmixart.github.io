@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=Italianno&family=Great+Vibes&family=Parisienne&family=Alex+Brush&family=Sacramento&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261214-gallery-collapsed">
+  <link rel="stylesheet" href="style.css?v=20261214-individual-kids-products">
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3BRRKP47P1"></script>
@@ -211,7 +211,22 @@ ion>
           <button type="button" class="button fixed-package-button" data-open-kids-package="deluxe">Personalizează</button>
         </article>
       </div>
-      <details class="package-gallery-details">
+      <details class="individual-kids-products">
+  <summary><span class="individual-kids-title">Produse disponibile separat</span><span class="individual-kids-subtitle">Bifează doar produsele dorite și alege cantitatea pentru fiecare.</span><span class="individual-kids-action">Alege produse</span></summary>
+  <div class="individual-kids-content">
+    <div class="individual-kids-grid">
+      <label class="individual-kids-item"><input type="checkbox" data-individual-product value="Cutie personalizată" data-price="20"><span class="individual-kids-name">Cutie personalizată</span><strong>20 lei</strong><span class="individual-kids-qty">Cantitate <input type="number" min="1" step="1" value="1" data-quantity disabled></span></label>
+      <label class="individual-kids-item"><input type="checkbox" data-individual-product value="Breloc personalizat" data-price="6"><span class="individual-kids-name">Breloc personalizat</span><strong>6 lei</strong><span class="individual-kids-qty">Cantitate <input type="number" min="1" step="1" value="1" data-quantity disabled></span></label>
+      <label class="individual-kids-item"><input type="checkbox" data-individual-product value="Carte poveste" data-price="35"><span class="individual-kids-name">Carte poveste</span><strong>35 lei</strong><span class="individual-kids-qty">Cantitate <input type="number" min="1" step="1" value="1" data-quantity disabled></span></label>
+      <label class="individual-kids-item"><input type="checkbox" data-individual-product value="Carte de colorat cu poze" data-price="40"><span class="individual-kids-name">Carte de colorat cu poze</span><strong>40 lei</strong><span class="individual-kids-qty">Cantitate <input type="number" min="1" step="1" value="1" data-quantity disabled></span></label>
+      <label class="individual-kids-item"><input type="checkbox" data-individual-product value="Carte de colorat cu stickere personalizate" data-price="45"><span class="individual-kids-name">Carte de colorat cu stickere</span><strong>45 lei</strong><span class="individual-kids-qty">Cantitate <input type="number" min="1" step="1" value="1" data-quantity disabled></span></label>
+      <label class="individual-kids-item"><input type="checkbox" data-individual-product value="Caietul detectivului (include diplomă)" data-price="30"><span class="individual-kids-name">Caietul detectivului <small>Include diplomă</small></span><strong>30 lei</strong><span class="individual-kids-qty">Cantitate <input type="number" min="1" step="1" value="1" data-quantity disabled></span></label>
+      <label class="individual-kids-item"><input type="checkbox" data-individual-product value="Carioci cu etichetă personalizată" data-price="5"><span class="individual-kids-name">Carioci personalizate</span><strong>5 lei</strong><span class="individual-kids-qty">Cantitate <input type="number" min="1" step="1" value="1" data-quantity disabled></span></label>
+    </div>
+    <div class="individual-kids-footer"><span id="individualKidsTotal">Total selectat: 0 lei</span><button type="button" class="button" id="addIndividualKidsProducts" disabled>Adaugă produsele bifate în coș</button></div>
+  </div>
+</details>
+<details class="package-gallery-details">
   <summary><span class="package-gallery-summary-title">Galerie de inspirație</span><span class="package-gallery-summary-subtitle">Vezi toate pachetele realizate și fotografiile lor</span><span class="package-gallery-summary-action">Deschide galeria</span></summary>
   <section class="package-customer-galleries" aria-label="Exemple de pachete realizate">
   <div class="section-heading"><div><p class="eyebrow">Galerie de inspirație</p><h2>Vezi pachetele realizate</h2><p>Fiecare galerie prezintă separat produsele și detaliile pachetului personalizat.</p></div></div>
@@ -542,7 +557,7 @@ function closePersonalizeModal(){const m=document.getElementById("personalizeMod
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closePersonalizeModal();});
 closePersonalizeModal();
 </script>
-<script src="script.js?v=20261214-package-gallery-zoom"></script>
+<script src="script.js?v=20261214-individual-kids-products"></script>
 
 </body>
 </html>
