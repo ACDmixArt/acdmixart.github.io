@@ -6056,8 +6056,10 @@ if (cartWhatsapp) {
     let message = getACDMixArtGreeting() + " Doresc să plasez o comandă ACDmixArt:\n\n";
     cart.forEach((item, index) => {
       message += `${index + 1}. ${item.nume}\nCantitate: ${item.quantity || 1}\nPreț/buc.: ${money(item.pret)}\nSubtotal: ${money(item.pret * (item.quantity || 1))}\n`;
-      if (item.personalizare?.tip === "componentaPachet") {
-        message += `Selectat din constructorul de pachete.\n`;
+      if (item.personalizare?.tip === "pachetCopii") {
+        message += `Cărți alese: ${item.personalizare.carti.join(", ")}\\nIncluse: ${item.personalizare.include.join(", ")}\\n`;
+      } else if (item.personalizare?.tip === "componentaPachet") {
+        message += `Selectat din constructorul de pachete.\\n`;
       } else if (item.personalizare?.tip === "formularPersonalizare") {
         message += `Detalii personalizare (categorie: ${item.personalizare.categorie}):\\n${item.personalizare.detalii}\\n`;
       } else if (item.personalizare?.tip === "caricatura") {
