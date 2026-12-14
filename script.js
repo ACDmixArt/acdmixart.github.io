@@ -5834,74 +5834,74 @@ function openAgendaCustomizer(productId, quantity = 1) {
 }
 
 /* =========================
-   CONSTRUCTOR PACHET PERSONALIZAT
+   PACHETE COPII PERSONALIZABILE
 ========================= */
-(function initPackageBuilder() {
-  const list = document.getElementById("packageBuilderList");
-  const totalEl = document.getElementById("packageBuilderTotal");
-  const countEl = document.getElementById("packageSelectionCount");
-  const addButton = document.getElementById("addPackageToCart");
-  if (!list || !totalEl || !countEl || !addButton) return;
-
+(function initKidsPackages() {
   const modal = document.getElementById("packageBuilderModal");
-  const openModalButton = document.getElementById("openPackageBuilder");
-  const closeModalButton = document.getElementById("closePackageBuilder");
-  const closeModal = () => { if (modal) modal.hidden = true; };
-  if (openModalButton && modal) openModalButton.addEventListener("click", () => { modal.hidden = false; });
-  if (closeModalButton) closeModalButton.addEventListener("click", closeModal);
-  if (modal) modal.querySelector("[data-close-package-builder]")?.addEventListener("click", closeModal);
+  const choices = document.getElementById("packageBookChoices");
+  const addButton = document.getElementById("addPackageToCart");
+  const countEl = document.getElementById("packageBookCount");
+  const priceEl = document.getElementById("packageFixedPrice");
+  const introEl = document.getElementById("packageBuilderIntro");
+  const closeButton = document.getElementById("closePackageBuilder");
+  if (!modal || !choices || !addButton || !countEl || !priceEl) return;
+
+  let packageType = "mini";
+  const config = {
+    mini: { name: "Pachet Mini", count: 2, price: 80 },
+    deluxe: { name: "Pachet Deluxe", count: 4, price: 150 }
+  };
+  const boxes = () => [...choices.querySelectorAll('input[type="checkbox"]')];
+  const closeModal = () => { modal.hidden = true; };
+
+  function updateChoices() {
+    const selected = boxes().filter(input => input.checked);
+    const limit = config[packageType].count;
+    boxes().forEach(input => { input.disabled = selected.length >= limit && !input.checked; });
+    countEl.textContent = selected.length + (selected.length === 1 ? " carte selectată" : " cărți selectate") + " / " + limit;
+    priceEl.textContent = config[packageType].price + " lei";
+    addButton.disabled = selected.length !== limit;
+  }
+
+  document.querySelectorAll("[data-open-kids-package]").forEach(button => {
+    button.addEventListener("click", () => {
+      packageType = button.dataset.openKidsPackage;
+      const current = config[packageType];
+      boxes().forEach(input => { input.checked = false; input.disabled = false; });
+      document.getElementById("personalizeModal")?.setAttribute("hidden", "");
+      document.getElementById("packageBuilderModalTitle").textContent = current.name + " – alege " + current.count + " cărți";
+      introEl.textContent = "Selectează exact " + current.count + " cărți. Prețul pachetului rămâne fix.";
+      updateChoices();
+      modal.hidden = false;
+    });
+  });
+  choices.addEventListener("change", updateChoices);
+  closeButton?.addEventListener("click", closeModal);
+  modal.querySelector("[data-close-package-builder]")?.addEventListener("click", closeModal);
   document.addEventListener("keydown", event => { if (event.key === "Escape") closeModal(); });
 
-    function selectedPackageItems() {
-    return [...list.querySelectorAll('input[type="checkbox"][data-package-item]:checked')].map(input => {
-      const row = input.closest(".package-option");
-      const quantityInput = row?.querySelector(".package-quantity");
-      const quantity = Math.max(1, Math.floor(Number(quantityInput?.value) || 1));
-      return {
-        nume: input.dataset.packageItem,
-        pret: Number(input.dataset.price),
-        quantity
-      };
-    });
-  }
-
-  function updatePackageSummary() {
-    const selected = selectedPackageItems();
-    const count = selected.reduce((sum, item) => sum + item.quantity, 0);
-    const total = selected.reduce((sum, item) => sum + item.pret * item.quantity, 0);
-    totalEl.textContent = money(total);
-    countEl.textContent = count ? count + (count === 1 ? " produs selectat" : " produse selectate") : "Niciun produs selectat";
-    addButton.disabled = selected.length === 0;
-  }
-
-  list.addEventListener("change", updatePackageSummary);
-  list.addEventListener("input", event => {
-    if (event.target.matches(".package-quantity")) {
-      event.target.value = Math.max(1, Math.floor(Number(event.target.value) || 1));
-      updatePackageSummary();
-    }
-  });
-
   addButton.addEventListener("click", () => {
-    const selected = selectedPackageItems();
-    if (!selected.length) return;
-    selected.forEach(item => cart.push({
-      id: "pachet-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8),
-      nume: item.nume,
-      categorie: "Pachet personalizat",
-      pret: item.pret,
-      quantity: item.quantity,
-      personalizare: { tip: "componentaPachet" }
-    }));
+    const selectedBooks = boxes().filter(input => input.checked).map(input => input.value);
+    const current = config[packageType];
+    if (selectedBooks.length !== current.count) return;
+    cart.push({
+      id: "pachet-copii-" + Date.now(),
+      nume: current.name,
+      categorie: "Pachete personalizabile pentru copii",
+      pret: current.price,
+      quantity: 1,
+      personalizare: {
+        tip: "pachetCopii",
+        carti: selectedBooks,
+        include: ["Cutie personalizată", "Carioci cu etichetă personalizată", "Breloc"]
+      }
+    });
     renderCart();
-    openCart();
     closeModal();
+    openCart();
   });
-
-  updatePackageSummary();
 })();
-
-
+ 
 /* =========================
    COȘ
 ========================= */
@@ -5978,6 +5978,8 @@ function renderCart() {
             ? `<p>Format: ${item.personalizare.format}<br>Personaje: ${item.personalizare.personaje} (incluse 1–2, suplimentare: ${item.personalizare.personajeSuplimentare})<br>Ținute de meserie: ${item.personalizare.tinuteProfesie ? "Da (+30 lei)" : "Nu"}<br>Mașină: ${item.personalizare.masina ? "Da (+15 lei)" : "Nu"}<br>Motocicletă: ${item.personalizare.motocicleta ? "Da (+15 lei)" : "Nu"}<br>Animal de companie: ${item.personalizare.animalCompanie ? "Da (+15 lei)" : "Nu"}<br>Detalii: ${item.personalizare.detalii || "Nespecificate"}</p>`
             : item.personalizare?.tip === "topper"
             ? `<p>Variantă: ${item.personalizare.varianta}<br>Tematică: ${item.personalizare.tematica}<br>Nume: ${item.personalizare.nume}<br>Vârstă: ${item.personalizare.varsta || "Nespecificată"}<br>Caricatură: ${item.personalizare.personaje} ${item.personalizare.personaje === 1 ? "personaj" : "personaje"} (+${money(item.personalizare.pretCaricatura)})<br>Alte detalii: ${item.personalizare.detalii || "Nespecificate"}</p>`
+            : item.personalizare?.tip === "pachetCopii"
+            ? `<p><strong>Cărți alese:</strong><br>${item.personalizare.carti.join("<br>")}<br><strong>Incluse:</strong> ${item.personalizare.include.join(", ")}</p>`
             : item.personalizare?.tip === "componentaPachet"
             ? `<p>Produs ales din constructorul de pachete.</p>`
             : item.personalizare?.tip === "formularPersonalizare"
