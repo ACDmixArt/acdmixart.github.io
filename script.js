@@ -5892,42 +5892,6 @@ function openAgendaCustomizer(productId, quantity = 1) {
 })();
 
 
-/* PACHETE FIXE CU ALEGEREA CARTILOR */
-(function initFixedPackages() {
- const modal=document.getElementById("packageChoiceModal"), options=document.getElementById("packageChoiceOptions"), confirm=document.getElementById("confirmPackageChoice");
- if(!modal||!options||!confirm)return;
- const title=document.getElementById("packageChoiceTitle"), instruction=document.getElementById("packageChoiceInstruction"), countLabel=document.getElementById("packageChoiceCount"), priceLabel=document.getElementById("packageChoicePrice");
- const books=[
-  {id:"poveste",name:"Carte poveste",desc:"Poveste personalizată în care copilul este personajul principal."},
-  {id:"poze",name:"Carte de colorat cu poze",desc:"Carte de colorat personalizată cu fotografii."},
-  {id:"stickere",name:"Carte de colorat cu stickere personalizate",desc:"Carte de colorat cu stickere personalizate."},
-  {id:"detectiv",name:"Caietul detectivului",desc:"Include și diplomă."}
- ];
- let size=0,price=0;
- const selected=()=>[...options.querySelectorAll('input:checked')].map(x=>books.find(b=>b.id===x.value)).filter(Boolean);
- function update(){
-  const chosen=selected(); countLabel.textContent=chosen.length+" / "+size+" cărți selectate"; priceLabel.textContent=price+" lei";
-  instruction.textContent="Alege exact "+size+" cărți dintre variantele de mai jos.";
-  options.querySelectorAll('input').forEach(x=>x.disabled=!x.checked&&chosen.length>=size);
-  confirm.disabled=chosen.length!==size;
- }
- function close(){modal.hidden=true;document.body.style.overflow="";options.replaceChildren();}
- options.addEventListener("change",update);
- document.querySelectorAll(".fixed-package-button").forEach(btn=>btn.addEventListener("click",()=>{
-  size=Number(btn.dataset.packageSize);price=Number(btn.dataset.packagePrice);
-  title.textContent=size===4?"Personalizează Pachetul Deluxe":"Personalizează Pachetul Mini";
-  options.innerHTML=books.map(b=>'<label class="package-choice-option"><input type="checkbox" value="'+b.id+'"><span><strong>'+b.name+'</strong><small>'+b.desc+'</small></span></label>').join("");
-  modal.hidden=false;document.body.style.overflow="hidden";update();
- }));
- document.getElementById("closePackageChoice")?.addEventListener("click",close);
- modal.addEventListener("click",e=>{if(e.target===modal)close();});
- confirm.addEventListener("click",()=>{
-  const chosen=selected();if(chosen.length!==size)return;
-  cart.push({id:"pachet-copii-"+Date.now(),nume:size===4?"Pachet Deluxe – 4 cărți":"Pachet Mini – 2 cărți",categorie:"Pachete copii",pret:price,quantity:1,personalizare:{tip:"pachetCopii",carti:chosen.map(b=>b.name),include:["Cutie personalizată","Carioci cu etichetă personalizată","Breloc personalizat"]}});
-  close();renderCart();openCart();
- });
-})();
-
 /* =========================
    COȘ
 ========================= */
@@ -6004,8 +5968,6 @@ function renderCart() {
             ? `<p>Format: ${item.personalizare.format}<br>Personaje: ${item.personalizare.personaje} (incluse 1–2, suplimentare: ${item.personalizare.personajeSuplimentare})<br>Ținute de meserie: ${item.personalizare.tinuteProfesie ? "Da (+30 lei)" : "Nu"}<br>Mașină: ${item.personalizare.masina ? "Da (+15 lei)" : "Nu"}<br>Motocicletă: ${item.personalizare.motocicleta ? "Da (+15 lei)" : "Nu"}<br>Animal de companie: ${item.personalizare.animalCompanie ? "Da (+15 lei)" : "Nu"}<br>Detalii: ${item.personalizare.detalii || "Nespecificate"}</p>`
             : item.personalizare?.tip === "topper"
             ? `<p>Variantă: ${item.personalizare.varianta}<br>Tematică: ${item.personalizare.tematica}<br>Nume: ${item.personalizare.nume}<br>Vârstă: ${item.personalizare.varsta || "Nespecificată"}<br>Caricatură: ${item.personalizare.personaje} ${item.personalizare.personaje === 1 ? "personaj" : "personaje"} (+${money(item.personalizare.pretCaricatura)})<br>Alte detalii: ${item.personalizare.detalii || "Nespecificate"}</p>`
-            : item.personalizare?.tip === "pachetCopii"
-            ? `<p>Cărți alese:<br>${item.personalizare.carti.join("<br>")}<br>Incluse: ${item.personalizare.include.join(", ")}</p>`
             : item.personalizare?.tip === "componentaPachet"
             ? `<p>Produs ales din constructorul de pachete.</p>`
             : item.personalizare?.tip === "formularPersonalizare"
@@ -6082,9 +6044,7 @@ if (cartWhatsapp) {
     let message = getACDMixArtGreeting() + " Doresc să plasez o comandă ACDmixArt:\n\n";
     cart.forEach((item, index) => {
       message += `${index + 1}. ${item.nume}\nCantitate: ${item.quantity || 1}\nPreț/buc.: ${money(item.pret)}\nSubtotal: ${money(item.pret * (item.quantity || 1))}\n`;
-      if (item.personalizare?.tip === "pachetCopii") {
-        message += `Cărți alese:\n${item.personalizare.carti.join("\n")}\nIncluse: ${item.personalizare.include.join(", ")}\n`;
-      } else if (item.personalizare?.tip === "componentaPachet") {
+      if (item.personalizare?.tip === "componentaPachet") {
         message += `Selectat din constructorul de pachete.\n`;
       } else if (item.personalizare?.tip === "formularPersonalizare") {
         message += `Detalii personalizare (categorie: ${item.personalizare.categorie}):\\n${item.personalizare.detalii}\\n`;
