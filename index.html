@@ -180,6 +180,17 @@ ion>
         <h2>Construiește-ți propriul pachet</h2>
         <p>Alege produsele pe care vrei să le incluzi. Fiecare are prețul afișat separat, iar totalul se calculează automat.</p>
       </div>
+      <div class="package-builder-launch">
+        <p>Alege produsele și cantitățile, iar site-ul îți calculează automat prețul total.</p>
+        <button type="button" class="button package-open-button" id="openPackageBuilder">Personalizează</button>
+      </div>
+      <div class="package-builder-modal" id="packageBuilderModal" hidden>
+        <div class="package-builder-modal-backdrop" data-close-package-builder></div>
+        <section class="package-builder-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="packageBuilderModalTitle">
+          <button type="button" class="package-builder-modal-close" id="closePackageBuilder" aria-label="Închide">×</button>
+          <p class="eyebrow">ACDmixArt · pachet personalizat</p>
+          <h3 id="packageBuilderModalTitle">Alege produsele dorite</h3>
+          <p class="package-builder-modal-intro">Toate produsele și prețurile sunt afișate aici, în același loc.</p>
       <div class="package-builder-panel">
         <div class="package-builder-list" id="packageBuilderList">
           <label class="package-option"><input type="checkbox" data-package-item="Cutie personalizată" data-price="20"><span class="package-option-name">Cutie personalizată</span><strong>20 lei</strong><input class="package-quantity" type="number" min="1" value="1" aria-label="Cantitate cutie personalizată"></label>
@@ -195,6 +206,8 @@ ion>
           <strong>Total pachet: <span id="packageBuilderTotal">0,00 lei</span></strong>
           <button type="button" class="button package-add-button" id="addPackageToCart" disabled>Adaugă selecția în coș</button>
         </div>
+      </div>
+        </section>
       </div>
     </section>
 
