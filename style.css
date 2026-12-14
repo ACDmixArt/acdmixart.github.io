@@ -5991,3 +5991,18 @@ section.personalize-modal-dialog .order-form .order-form-actions .order-add-to-c
 .package-builder-modal-close{position:absolute;right:17px;top:10px;border:0;background:transparent;font-size:32px;color:#756b66;cursor:pointer}
 .package-builder-modal-dialog .package-builder-panel{padding:0;border:0;box-shadow:none;background:transparent}
 @media(max-width:680px){.package-builder-modal{padding:8px}.package-builder-modal-dialog{max-height:94vh;padding:22px 14px}.package-builder-modal-dialog h3{font-size:27px}.package-builder-modal-dialog .package-option{grid-template-columns:20px minmax(0,1fr) auto 52px;gap:7px}.package-builder-modal-dialog .package-quantity{width:52px}}
+
+/* Selector pachete Mini si Deluxe */
+.package-price-reference{border:1px solid #eadbd7;border-radius:14px;padding:14px 16px;margin:18px 0;background:#fff}
+.package-price-reference h4{margin:0 0 8px;color:#51443f;font-size:16px}
+.package-price-reference>div{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px solid #f1e9e6;color:#625752;font-size:14px}
+.package-price-reference>div:last-child{border:0}
+.package-price-reference strong{white-space:nowrap;color:#8e626c}
+.package-book-option{align-items:center}
+.package-book-option img,.package-book-placeholder{width:76px;height:92px;object-fit:cover;border-radius:8px;flex:none;background:#f7edf0}
+.package-book-placeholder{display:grid;place-items:center;font-size:30px}
+.package-book-option:has(input:checked){border-color:#b78a93;background:#fcf5f5}
+.package-builder-modal-dialog .package-choice-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+.package-builder-modal-dialog .package-choice-option{min-width:0}
+.package-builder-modal-dialog .package-choice-option span{min-width:0}
+@media(max-width:620px){.package-builder-modal-dialog .package-choice-options{grid-template-columns:1fr}.package-book-option img,.package-book-placeholder{width:68px;height:82px}}
