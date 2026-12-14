@@ -6045,14 +6045,14 @@ section.personalize-modal-dialog .order-form .order-form-actions .order-add-to-c
 .package-photo-lightbox{z-index:2147483000}
 
 
-/* Imagine de impact pentru prezentarea pachetelor */
+/* Imagine de impact pentru prezentarea pachetelor — fotografii portret */
 .package-builder-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,.95fr);align-items:center;gap:clamp(24px,4vw,54px);max-width:1080px;margin:0 auto 34px;padding:clamp(20px,3vw,34px);text-align:left;background:linear-gradient(135deg,#fffaf8,#fff);border:1px solid #efdfda;border-radius:24px;box-shadow:0 12px 32px rgba(89,61,57,.07)}
 .package-builder-hero-copy{max-width:520px}
 .package-builder-hero-copy h2{font-size:clamp(34px,4.2vw,48px);line-height:1.04;margin:9px 0 15px}
 .package-builder-hero-copy>p:not(.eyebrow){font-size:16px;line-height:1.75;color:var(--muted,#756b66);margin:0 0 15px}
 .package-hero-prompt{display:inline-block;color:#946875;font-weight:700;font-size:13px;line-height:1.5}
 .package-builder-hero-visual{min-width:0}
-.package-hero-main-image{display:block;width:100%;height:280px;object-fit:contain;background:#fff;border-radius:16px;border:1px solid #f0e5e1}
-.package-hero-detail-images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
-.package-hero-detail-images img{display:block;width:100%;height:92px;object-fit:cover;border-radius:10px;border:1px solid #f0e5e1;background:#fff}
-@media(max-width:760px){.package-builder-hero{grid-template-columns:1fr;gap:18px;text-align:left;padding:18px}.package-hero-main-image{height:240px}.package-hero-detail-images img{height:88px}}
+.package-hero-main-image{display:block;width:100%;max-width:430px;aspect-ratio:3/4;height:auto;max-height:560px;margin:0 auto;object-fit:contain;object-position:center;background:#fff;border-radius:16px;border:1px solid #f0e5e1}
+.package-hero-detail-images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px auto 0;max-width:430px}
+.package-hero-detail-images img{display:block;width:100%;aspect-ratio:3/4;height:auto;object-fit:contain;object-position:center;border-radius:10px;border:1px solid #f0e5e1;background:#fff}
+@media(max-width:760px){.package-builder-hero{grid-template-columns:1fr;gap:18px;text-align:left;padding:18px}.package-hero-main-image{max-width: min(100%,390px);max-height:none}.package-hero-detail-images{max-width:min(100%,390px)}.package-hero-detail-images img{height:auto}}
