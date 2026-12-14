@@ -5934,8 +5934,7 @@ function openAgendaCustomizer(productId, quantity = 1) {
       cart.push({
         id: "produs-copii-" + check.value.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
         nume: check.value, categorie: "Produse personalizate pentru copii",
-        pret: Number(check.dataset.price), quantity,
-        personalizare: { tip: "produsCopiiIndividual" }
+        pret: Number(check.dataset.price), quantity
       });
       check.checked = false;
       check.closest(".individual-kids-item").querySelector("[data-quantity]").value = "1";
