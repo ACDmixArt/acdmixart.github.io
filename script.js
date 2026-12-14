@@ -5912,11 +5912,12 @@ function openAgendaCustomizer(productId, quantity = 1) {
   confirm.disabled=chosen.length!==size;
  }
  function close(){modal.hidden=true;document.body.style.overflow="";options.replaceChildren();}
+ options.addEventListener("change",update);
  document.querySelectorAll(".fixed-package-button").forEach(btn=>btn.addEventListener("click",()=>{
   size=Number(btn.dataset.packageSize);price=Number(btn.dataset.packagePrice);
   title.textContent=size===4?"Personalizează Pachetul Deluxe":"Personalizează Pachetul Mini";
   options.innerHTML=books.map(b=>'<label class="package-choice-option"><input type="checkbox" value="'+b.id+'"><span><strong>'+b.name+'</strong><small>'+b.desc+'</small></span></label>').join("");
-  options.addEventListener("change",update);modal.hidden=false;document.body.style.overflow="hidden";update();
+  modal.hidden=false;document.body.style.overflow="hidden";update();
  }));
  document.getElementById("closePackageChoice")?.addEventListener("click",close);
  modal.addEventListener("click",e=>{if(e.target===modal)close();});
