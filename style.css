@@ -5928,3 +5928,23 @@ section.personalize-modal-dialog .order-form .order-form-actions .order-add-to-c
   .dius-intro-image-wrap img { max-height: none; }
   .dius-intro-image-caption { right: 10px; bottom: 10px; padding: 5px 9px; font-size: 12px; }
 }
+
+
+/* Constructor pachet personalizat */
+.package-builder-section{max-width:1180px;margin:56px auto;padding:0 24px}
+.package-builder-heading{text-align:center;max-width:720px;margin:0 auto 28px}
+.package-builder-heading h2{font-family:"Cormorant Garamond",serif;font-size:clamp(30px,4vw,44px);font-weight:500;color:var(--text,#51443f);margin:7px 0 10px}
+.package-builder-heading>p:last-child{color:var(--muted,#756b66);line-height:1.7;margin:0}
+.package-builder-panel{background:#fffdfb;border:1px solid #eadbd7;border-radius:22px;padding:clamp(16px,3vw,30px);box-shadow:0 12px 35px rgba(89,61,57,.07)}
+.package-builder-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.package-option{display:grid;grid-template-columns:20px minmax(0,1fr) auto 66px;align-items:center;gap:12px;padding:14px 12px;border:1px solid #eee3df;border-radius:13px;background:#fff;cursor:pointer;min-width:0}
+.package-option>input[type=checkbox]{width:17px;height:17px;accent-color:#9c737b}
+.package-option-name{font-weight:600;color:#51443f;line-height:1.35}
+.package-option-name small{display:block;font-size:12px;font-weight:400;color:#8b7773;margin-top:3px}
+.package-option>strong{white-space:nowrap;color:#8e626c;font-size:14px}
+.package-quantity{width:66px;min-width:0;padding:8px 5px;border:1px solid #e6d8d4;border-radius:8px;background:#fff;text-align:center;color:#51443f}
+.package-builder-summary{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #eee3df;margin-top:22px;padding-top:20px;color:#756b66}
+.package-builder-summary>strong{font-size:18px;color:#51443f}
+.package-builder-summary>strong span{color:#946875}
+.package-add-button:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:680px){.package-builder-section{padding:0 15px;margin:40px auto}.package-builder-list{grid-template-columns:1fr}.package-option{grid-template-columns:20px minmax(0,1fr) auto 58px;gap:8px;padding:12px 9px}.package-quantity{width:58px}.package-builder-summary{align-items:stretch;flex-direction:column}.package-add-button{width:100%}}
