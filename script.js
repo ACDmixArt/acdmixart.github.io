@@ -6092,6 +6092,38 @@ if (cartWhatsapp) {
 
 
 
+/* Lightbox pentru fotografiile exemplelor de pachete personalizate */
+document.addEventListener("click", event => {
+  const image = event.target.closest(
+    ".package-example-gallery img, .package-included-gallery img, .fixed-package-image"
+  );
+  if (!image) return;
+
+  const overlay = document.createElement("div");
+  overlay.className = "package-photo-lightbox";
+  overlay.setAttribute("role", "dialog");
+  overlay.setAttribute("aria-modal", "true");
+  overlay.setAttribute("aria-label", image.alt || "Fotografie pachet personalizat");
+  overlay.innerHTML = `
+    <button type="button" class="package-photo-close" aria-label="Închide fotografia">×</button>
+    <img src="${image.src}" alt="">
+    <p></p>
+  `;
+  overlay.querySelector("img").alt = image.alt || "Fotografie pachet personalizat";
+  overlay.querySelector("p").textContent = image.alt || "";
+  const close = () => {
+    overlay.remove();
+    document.body.style.overflow = "";
+    document.removeEventListener("keydown", onKey);
+  };
+  const onKey = e => { if (e.key === "Escape") close(); };
+  overlay.querySelector(".package-photo-close").addEventListener("click", close);
+  overlay.addEventListener("click", e => { if (e.target === overlay) close(); });
+  document.addEventListener("keydown", onKey);
+  document.body.style.overflow = "hidden";
+  document.body.appendChild(overlay);
+});
+
 /* =========================
    GALERIE FOTO ACDmixArt + DETALII PRODUS
 ========================= */
