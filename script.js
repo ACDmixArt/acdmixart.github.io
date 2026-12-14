@@ -5902,6 +5902,49 @@ function openAgendaCustomizer(productId, quantity = 1) {
   });
 })();
  
+
+/* Produse pentru copii disponibile separat, cu selecție și cantități independente */
+(function initIndividualKidsProducts() {
+  const section = document.querySelector(".individual-kids-products");
+  if (!section) return;
+  const checks = [...section.querySelectorAll("[data-individual-product]")];
+  const totalEl = section.querySelector("#individualKidsTotal");
+  const addButton = section.querySelector("#addIndividualKidsProducts");
+  const moneyLabel = amount => new Intl.NumberFormat("ro-RO", { maximumFractionDigits: 2 }).format(amount) + " lei";
+  function update() {
+    let total = 0, selected = 0;
+    checks.forEach(check => {
+      const quantity = check.closest(".individual-kids-item").querySelector("[data-quantity]");
+      quantity.disabled = !check.checked;
+      const qty = Math.max(1, Math.floor(Number(quantity.value) || 1));
+      if (check.checked) { selected++; total += Number(check.dataset.price) * qty; }
+    });
+    totalEl.textContent = "Total selectat: " + moneyLabel(total);
+    addButton.disabled = selected === 0;
+  }
+  checks.forEach(check => {
+    check.addEventListener("change", update);
+    check.closest(".individual-kids-item").querySelector("[data-quantity]").addEventListener("input", update);
+  });
+  addButton.addEventListener("click", () => {
+    const selected = checks.filter(check => check.checked);
+    if (!selected.length) return;
+    selected.forEach(check => {
+      const quantity = Math.max(1, Math.floor(Number(check.closest(".individual-kids-item").querySelector("[data-quantity]").value) || 1));
+      cart.push({
+        id: "produs-copii-" + check.value.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
+        nume: check.value, categorie: "Produse personalizate pentru copii",
+        pret: Number(check.dataset.price), quantity,
+        personalizare: { tip: "produsCopiiIndividual" }
+      });
+      check.checked = false;
+      check.closest(".individual-kids-item").querySelector("[data-quantity]").value = "1";
+    });
+    update(); renderCart(); openCart();
+  });
+  update();
+})();
+
 /* =========================
    COȘ
 ========================= */
