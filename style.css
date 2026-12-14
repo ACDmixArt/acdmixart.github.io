@@ -5953,6 +5953,7 @@ section.personalize-modal-dialog .order-form .order-form-actions .order-add-to-c
 .fixed-package-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:850px;margin:0 auto}
 .fixed-package-card{display:flex;flex-direction:column;align-items:flex-start;padding:28px;border:1px solid #eadbd7;border-radius:22px;background:linear-gradient(145deg,#fffdfb,#fbf4f2);box-shadow:0 12px 32px rgba(89,61,57,.07)}
 .fixed-package-tag{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#9a6f78;font-weight:700}
+.fixed-package-image{display:block;width:100%;height:210px;object-fit:cover;object-position:center;border-radius:15px;margin:14px 0 10px;border:1px solid #eadbd7}
 .fixed-package-card h3{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:600;color:#51443f;margin:8px 0 2px}
 .fixed-package-books{margin:0 0 14px;color:#946875;font-weight:700}
 .fixed-package-card ul{padding-left:20px;margin:0 0 18px;line-height:1.9;color:#625752}
