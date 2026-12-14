@@ -6069,3 +6069,27 @@ section.personalize-modal-dialog .order-form .order-form-actions .order-add-to-c
 .package-gallery-summary-subtitle{font-size:14px;color:var(--muted,#756b66);padding-right:35px}
 .package-gallery-summary-action{font-size:12px;font-weight:700;color:#946875;margin-top:5px;text-transform:uppercase;letter-spacing:.04em}
 .package-gallery-details>.package-customer-galleries{max-width:none;margin:0;padding:20px;background:#fff;border:1px solid #eadbd7;border-top:0;border-radius:0 0 16px 16px}
+
+
+/* Selecție individuală pentru produsele personalizate dedicate copiilor */
+.individual-kids-products{max-width:1080px;margin:20px auto 24px;padding:0 18px}
+.individual-kids-products>summary{list-style:none;display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:18px 22px;border:1px solid #eadbd7;border-radius:16px;background:#fff;cursor:pointer;position:relative;box-shadow:0 5px 18px rgba(80,55,45,.04)}
+.individual-kids-products>summary::-webkit-details-marker{display:none}
+.individual-kids-products>summary:after{content:"＋";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:25px;color:#946875}
+.individual-kids-products[open]>summary{border-radius:16px 16px 0 0}
+.individual-kids-products[open]>summary:after{content:"−"}
+.individual-kids-title{font-size:19px;font-weight:800;color:var(--text,#29202a)}
+.individual-kids-subtitle{font-size:14px;color:var(--muted,#756b66);padding-right:34px}
+.individual-kids-action{font-size:12px;font-weight:700;color:#946875;text-transform:uppercase;letter-spacing:.04em;margin-top:4px}
+.individual-kids-content{padding:18px;border:1px solid #eadbd7;border-top:0;border-radius:0 0 16px 16px;background:#fff}
+.individual-kids-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.individual-kids-item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:9px;padding:13px;border:1px solid #eee2de;border-radius:12px;background:#fffaf8}
+.individual-kids-item>input[type=checkbox]{width:19px;height:19px;accent-color:#b77e88}
+.individual-kids-name{font-weight:650;font-size:14px;line-height:1.35}
+.individual-kids-name small{display:block;font-weight:400;color:#756b66}
+.individual-kids-item>strong{font-size:14px;white-space:nowrap;color:#946875}
+.individual-kids-qty{grid-column:2/4;display:flex;align-items:center;gap:8px;font-size:12px;color:#756b66}
+.individual-kids-qty input{width:72px;padding:6px;border:1px solid #e4d5d0;border-radius:8px;background:#fff}
+.individual-kids-footer{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:16px;padding-top:14px;border-top:1px solid #eee2de;font-weight:700}
+.individual-kids-footer button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:640px){.individual-kids-grid{grid-template-columns:1fr}.individual-kids-footer{align-items:stretch;flex-direction:column}.individual-kids-footer button{width:100%}}
