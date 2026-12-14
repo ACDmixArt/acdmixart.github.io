@@ -6006,3 +6006,15 @@ section.personalize-modal-dialog .order-form .order-form-actions .order-add-to-c
 .package-builder-modal-dialog .package-choice-option{min-width:0}
 .package-builder-modal-dialog .package-choice-option span{min-width:0}
 @media(max-width:620px){.package-builder-modal-dialog .package-choice-options{grid-template-columns:1fr}.package-book-option img,.package-book-placeholder{width:68px;height:82px}}
+
+
+/* Fotografii reale pentru selectorul pachetelor copii */
+.package-example-gallery{margin:18px 0 20px}
+.package-example-gallery h4{margin:0 0 10px;color:#51443f;font-size:16px}
+.package-example-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.package-example-gallery-grid img{display:block;width:100%;height:145px;object-fit:cover;border-radius:10px;border:1px solid #eadbd7}
+.package-included-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.package-included-gallery figure{margin:0;min-width:0;text-align:center}
+.package-included-gallery img{display:block;width:100%;height:115px;object-fit:cover;border-radius:10px;background:#fff;border:1px solid #eadbd7}
+.package-included-gallery figcaption{margin-top:5px;font-weight:600;font-size:13px;color:#625752}
+@media(max-width:620px){.package-example-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.package-example-gallery-grid img{height:125px}.package-included-gallery img{height:90px}}
