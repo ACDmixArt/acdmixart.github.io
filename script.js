@@ -5832,6 +5832,65 @@ function openAgendaCustomizer(productId, quantity = 1) {
     openCart();
   });
 }
+
+/* =========================
+   CONSTRUCTOR PACHET PERSONALIZAT
+========================= */
+(function initPackageBuilder() {
+  const list = document.getElementById("packageBuilderList");
+  const totalEl = document.getElementById("packageBuilderTotal");
+  const countEl = document.getElementById("packageSelectionCount");
+  const addButton = document.getElementById("addPackageToCart");
+  if (!list || !totalEl || !countEl || !addButton) return;
+
+  function selectedPackageItems() {
+    return [...list.querySelectorAll('input[type="checkbox"][data-package-item]:checked')].map(input => {
+      const row = input.closest(".package-option");
+      const quantityInput = row?.querySelector(".package-quantity");
+      const quantity = Math.max(1, Math.floor(Number(quantityInput?.value) || 1));
+      return {
+        nume: input.dataset.packageItem,
+        pret: Number(input.dataset.price),
+        quantity
+      };
+    });
+  }
+
+  function updatePackageSummary() {
+    const selected = selectedPackageItems();
+    const count = selected.reduce((sum, item) => sum + item.quantity, 0);
+    const total = selected.reduce((sum, item) => sum + item.pret * item.quantity, 0);
+    totalEl.textContent = money(total);
+    countEl.textContent = count ? count + (count === 1 ? " produs selectat" : " produse selectate") : "Niciun produs selectat";
+    addButton.disabled = selected.length === 0;
+  }
+
+  list.addEventListener("change", updatePackageSummary);
+  list.addEventListener("input", event => {
+    if (event.target.matches(".package-quantity")) {
+      event.target.value = Math.max(1, Math.floor(Number(event.target.value) || 1));
+      updatePackageSummary();
+    }
+  });
+
+  addButton.addEventListener("click", () => {
+    const selected = selectedPackageItems();
+    if (!selected.length) return;
+    selected.forEach(item => cart.push({
+      id: "pachet-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8),
+      nume: item.nume,
+      categorie: "Pachet personalizat",
+      pret: item.pret,
+      quantity: item.quantity,
+      personalizare: { tip: "componentaPachet" }
+    }));
+    renderCart();
+    openCart();
+  });
+
+  updatePackageSummary();
+})();
+
 /* =========================
    COȘ
 ========================= */
@@ -5908,6 +5967,8 @@ function renderCart() {
             ? `<p>Format: ${item.personalizare.format}<br>Personaje: ${item.personalizare.personaje} (incluse 1–2, suplimentare: ${item.personalizare.personajeSuplimentare})<br>Ținute de meserie: ${item.personalizare.tinuteProfesie ? "Da (+30 lei)" : "Nu"}<br>Mașină: ${item.personalizare.masina ? "Da (+15 lei)" : "Nu"}<br>Motocicletă: ${item.personalizare.motocicleta ? "Da (+15 lei)" : "Nu"}<br>Animal de companie: ${item.personalizare.animalCompanie ? "Da (+15 lei)" : "Nu"}<br>Detalii: ${item.personalizare.detalii || "Nespecificate"}</p>`
             : item.personalizare?.tip === "topper"
             ? `<p>Variantă: ${item.personalizare.varianta}<br>Tematică: ${item.personalizare.tematica}<br>Nume: ${item.personalizare.nume}<br>Vârstă: ${item.personalizare.varsta || "Nespecificată"}<br>Caricatură: ${item.personalizare.personaje} ${item.personalizare.personaje === 1 ? "personaj" : "personaje"} (+${money(item.personalizare.pretCaricatura)})<br>Alte detalii: ${item.personalizare.detalii || "Nespecificate"}</p>`
+            : item.personalizare?.tip === "componentaPachet"
+            ? `<p>Produs ales din constructorul de pachete.</p>`
             : item.personalizare?.tip === "formularPersonalizare"
             ? `<p><strong>Personalizare:</strong> detaliile completate vor fi incluse în mesajul de comandă WhatsApp.</p>`
             : item.personalizare?.tip === "martisor"
@@ -5982,7 +6043,9 @@ if (cartWhatsapp) {
     let message = getACDMixArtGreeting() + " Doresc să plasez o comandă ACDmixArt:\n\n";
     cart.forEach((item, index) => {
       message += `${index + 1}. ${item.nume}\nCantitate: ${item.quantity || 1}\nPreț/buc.: ${money(item.pret)}\nSubtotal: ${money(item.pret * (item.quantity || 1))}\n`;
-      if (item.personalizare?.tip === "formularPersonalizare") {
+      if (item.personalizare?.tip === "componentaPachet") {
+        message += `Selectat din constructorul de pachete.\n`;
+      } else if (item.personalizare?.tip === "formularPersonalizare") {
         message += `Detalii personalizare (categorie: ${item.personalizare.categorie}):\\n${item.personalizare.detalii}\\n`;
       } else if (item.personalizare?.tip === "caricatura") {
         message += `Format: ${item.personalizare.format}\nPersonaje: ${item.personalizare.personaje} (suplimentare: ${item.personalizare.personajeSuplimentare}, +${money(item.personalizare.pretPersonajeSuplimentare)})\nȚinute de meserie: ${item.personalizare.tinuteProfesie ? "Da (+30 lei)" : "Nu"}\nMașină: ${item.personalizare.masina ? "Da (+15 lei)" : "Nu"}\nMotocicletă: ${item.personalizare.motocicleta ? "Da (+15 lei)" : "Nu"}\nAnimal de companie: ${item.personalizare.animalCompanie ? "Da (+15 lei)" : "Nu"}\nAlte detalii: ${item.personalizare.detalii || "Nespecificate"}\n`;
