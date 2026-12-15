@@ -4551,6 +4551,15 @@ const products = [
   },
 ];
 
+products.push(
+  { id:401, nume:"Set Cărți personalizat – Giulia", categorie:"Set Cărți", pret:80, descriere:"Exemplu de set personalizat pentru copii. Poți comanda produsele individual, la prețurile afișate, sau poți alege Set Mini (80 lei) ori Set Maxim (150 lei).", poze:["carte-aventura-giuliei-tara-povestilor-coperta.jpg","cutie-colectia-cartilor-giulia.jpg","pachet-carticele-personalizate-giulia.jpg","carte-aventura-giuliei-coperta-kpop.jpg","carte-colorat-giulia-kpop.jpg","carte-aventura-giuliei-interior-poveste.jpg","carte-colorat-portret-familie-giulia.jpg","carte-aventura-giuliei-coperta-portret.jpg","carte-aventura-giuliei-autocolante.jpg"] },
+  { id:402, nume:"Set Cărți personalizat – Ava", categorie:"Set Cărți", pret:80, descriere:"Exemplu de set personalizat pentru copii. Poți comanda produsele individual, la prețurile afișate, sau poți alege Set Mini (80 lei) ori Set Maxim (150 lei).", poze:["images/pachet-1-prezentare-ava.jpg","images/cutie-personalizata-ava.jpg","images/carte-personalizata-ava.jpg","images/caietul-detectivului-ava-coperta-1.jpg","images/caietul-detectivului-ava-coperta-2.jpg","images/diploma-micul-detectiv-ava.jpg","images/carioci-personalizate-ava.jpg","images/breloc-foto-personalizat-ava.jpg"] },
+  { id:403, nume:"Set Cărți personalizat – Selim", categorie:"Set Cărți", pret:80, descriere:"Exemplu de set personalizat pentru copii. Poți comanda produsele individual, la prețurile afișate, sau poți alege Set Mini (80 lei) ori Set Maxim (150 lei).", poze:["cutie-personalizata-selim.jpg","carte-colectia-selim-coperta.jpg","carte-aventura-selim-ava-scanteie-coperta.jpg","carte-aventura-selim-interior.jpg","carte-colorat-selim-interior.jpg","caiet-detectivului-selim-coperta.jpg","caiet-detectivului-selim-interior.jpg","diploma-detectivului-selim.jpg","carioci-personalizate-selim.jpg","breloc-personalizat-selim.jpg"] },
+  { id:404, nume:"Set Cărți personalizat – Kevin", categorie:"Set Cărți", pret:80, descriere:"Exemplu de set personalizat pentru copii. Poți comanda produsele individual, la prețurile afișate, sau poți alege Set Mini (80 lei) ori Set Maxim (150 lei).", poze:["galerie-kevin/kevin-01-cutie.jpg","galerie-kevin/kevin-02-coperta-personalizata.jpg","galerie-kevin/kevin-03-pagini-colorat.jpg","galerie-kevin/kevin-04-poveste-colorat.jpg","galerie-kevin/kevin-05-caiet-detectiv.jpg","galerie-kevin/kevin-06-interior-detectiv.jpg","galerie-kevin/kevin-07-diploma.jpg","galerie-kevin/kevin-08-carioci-personalizate.jpg","galerie-kevin/kevin-09-breloc.jpg"] },
+  { id:405, nume:"Set Cărți personalizat – Theodor", categorie:"Set Cărți", pret:80, descriere:"Exemplu de set personalizat pentru copii. Poți comanda produsele individual, la prețurile afișate, sau poți alege Set Mini (80 lei) ori Set Maxim (150 lei).", poze:["images/products/theodor-coperta-colectia-mea-de-carti.jpg","images/products/theodor-poveste-aventurile-lui-si-ale-lui-mos-craciun-coperta.jpg","images/products/theodor-poveste-mos-craciun-interior.jpg","images/products/theodor-caietul-micului-detectiv-coperta.jpg","images/products/theodor-caiet-detectiv-probe-si-jocuri-interior.jpg","images/products/theodor-diploma-micul-detectiv.jpg","images/products/theodor-carioci-personalizate.jpg","images/products/theodor-breloc-personalizat.jpg"] },
+  { id:406, nume:"Set Cărți personalizat – Yanis", categorie:"Set Cărți", pret:80, descriere:"Exemplu de set personalizat pentru copii. Poți comanda produsele individual, la prețurile afișate, sau poți alege Set Mini (80 lei) ori Set Maxim (150 lei).", poze:["images/products/yanis-01-cutie-colectia-mea-de-carti.jpg","images/products/yanis-02-coperta-personalizata-portret.jpg","images/products/yanis-03-carte-colorat-personalizata-interior.jpg","images/products/yanis-04-caiet-detectivului-coperta.jpg","images/products/yanis-05-caiet-detectivului-interior-misiuni.jpg","images/products/yanis-06-diploma-micului-detectiv.jpg","images/products/yanis-07-carioci-personalizate.jpg","images/products/yanis-08-breloc-personalizat-foto.jpg"] }
+);
+
 // Preț de bază și opțiuni pentru mărturiile magnetice standard.
 const MAGNETIC_TESTIMONY_EXCLUSIONS = new Set([
   "mărturie magnetică nuntă și botez",
@@ -4613,6 +4622,7 @@ function categories() {
     "Pahare",
     "Toppere",
     "Cărți",
+    "Set Cărți",
     "Caricaturi",
     "Cărți de vizită",
     "Jurnale",
@@ -4867,7 +4877,7 @@ function renderProducts() {
             <span id="desc-full-${product.id}" hidden>${descrierePersonalizare(product)}</span>
           </p>
           ${descrierePersonalizare(product).trim().split(/\s+/).length > 3 ? `<button type="button" class="description-toggle" aria-expanded="false" onclick="toggleProductDescription(${product.id}, this)">Vezi mai mult</button>` : ""}
-          ${product.pretVechi ? `<p class="product-promotion" style="display:inline-block;margin:0 0 5px;padding:4px 9px;border-radius:12px;background:#fce7eb;color:#9b334c;font-size:12px;font-weight:700;">PROMOȚIE până la ${product.promotiePanaLa}</p><p class="product-price" id="price-${product.id}"><span style="color:#777;text-decoration:line-through;font-size:.9em;margin-right:7px;">${money(product.pretVechi)}</span><strong style="color:#b33a55;">${money(unitPriceForQuantity(product, 1))} / buc.</strong></p>` : `<p class="product-price" id="price-${product.id}">${money(unitPriceForQuantity(product, 1))} / buc.</p>`}
+          ${product.categorie === "Set Cărți" ? '<div class="bookset-card-prices"><span>Produse individuale: <strong>5–45 lei</strong></span><span>Set Mini: <strong>80 lei</strong></span><span>Set Maxim: <strong>150 lei</strong></span></div>' : (${product.pretVechi ? `<p class="product-promotion" style="display:inline-block;margin:0 0 5px;padding:4px 9px;border-radius:12px;background:#fce7eb;color:#9b334c;font-size:12px;font-weight:700;">PROMOȚIE până la ${product.promotiePanaLa}</p><p class="product-price" id="price-${product.id}"><span style="color:#777;text-decoration:line-through;font-size:.9em;margin-right:7px;">${money(product.pretVechi)}</span><strong style="color:#b33a55;">${money(unitPriceForQuantity(product, 1))} / buc.</strong></p>` : `<p class="product-price" id="price-${product.id}">${money(unitPriceForQuantity(product, 1))} / buc.</p>`})}
           ${isPhotoMagnet(product) ? '<p class="product-minimum-order">' + minimumQuantityMessage(product) + '</p>' : ""}
           ${Array.isArray(product.tarifeCantitate) ? `<p class="product-tier-prices" style="font-size:13px;line-height:1.5;margin:4px 0 10px;">1–49 buc.: 2,50 lei/buc.<br>50–100 buc.: 2 lei/buc.<br>Peste 100 buc.: 1,70 lei/buc.</p>` : ""}
           <div class="product-quantity">
@@ -4876,7 +4886,9 @@ function renderProducts() {
             <button type="button" aria-label="Crește cantitatea" onclick="changeProductQuantity(${product.id}, 1)">+</button>
           </div>
           ${
-            product.categorie === "Toppere"
+            product.categorie === "Set Cărți"
+              ? `<button type="button" class="add-cart" onclick="openBookSetCustomizer(${product.id}, document.getElementById('qty-${product.id}').textContent)">Alege produsele / setul</button>`
+              : product.categorie === "Toppere"
               ? `<button type="button" class="add-cart" onclick="openTopperCustomizer(${product.id}, document.getElementById('qty-${product.id}').textContent)">Alege topperul</button>`
               : product.categorie === "Torturi din cutiuțe"
               ? `<button type="button" class="add-cart" onclick="${product.id === 337 ? "openPungiCustomizer" : "openCakeBoxCustomizer"}(${product.id}, document.getElementById('qty-${product.id}').textContent)">Personalizează</button>`
@@ -5834,115 +5846,97 @@ function openAgendaCustomizer(productId, quantity = 1) {
 }
 
 /* =========================
-   PACHETE COPII PERSONALIZABILE
+   SETURI DE CĂRȚI PERSONALIZATE
 ========================= */
-(function initKidsPackages() {
-  const modal = document.getElementById("packageBuilderModal");
-  const choices = document.getElementById("packageBookChoices");
-  const addButton = document.getElementById("addPackageToCart");
-  const countEl = document.getElementById("packageBookCount");
-  const priceEl = document.getElementById("packageFixedPrice");
-  const introEl = document.getElementById("packageBuilderIntro");
-  const closeButton = document.getElementById("closePackageBuilder");
-  if (!modal || !choices || !addButton || !countEl || !priceEl) return;
-
-  let packageType = "mini";
-  const config = {
-    mini: { name: "Pachet Mini", count: 2, price: 80 },
-    deluxe: { name: "Pachet Deluxe", count: 4, price: 150 }
-  };
-  const boxes = () => [...choices.querySelectorAll('input[type="checkbox"]')];
-  const closeModal = () => { modal.hidden = true; };
-
-  function updateChoices() {
-    const selected = boxes().filter(input => input.checked);
-    const limit = config[packageType].count;
-    boxes().forEach(input => { input.disabled = selected.length >= limit && !input.checked; });
-    countEl.textContent = selected.length + (selected.length === 1 ? " carte selectată" : " cărți selectate") + " / " + limit;
-    priceEl.textContent = config[packageType].price + " lei";
-    addButton.disabled = selected.length !== limit;
+function openBookSetCustomizer(productId, quantity = 1) {
+  const product = products.find(item => item.id === Number(productId) && item.categorie === "Set Cărți");
+  if (!product) return;
+  const qty = Math.max(1, Math.floor(Number(quantity) || 1));
+  document.querySelector(".bookset-customizer-modal")?.remove();
+  const individual = [
+    ["Cutie personalizată",20],["Breloc personalizat",6],["Carte poveste",35],
+    ["Carte de colorat cu poze",40],["Carte de colorat cu stickere",45],
+    ["Caietul detectivului (include diplomă)",30],["Carioci cu etichetă personalizată",5]
+  ];
+  const bookTypes = ["Carte poveste","Carte de colorat cu poze","Carte de colorat cu stickere","Caietul detectivului (cu diplomă)"];
+  const modal = document.createElement("div");
+  modal.className = "bookset-customizer-modal";
+  modal.style.cssText = "position:fixed;inset:0;background:rgba(38,30,29,.68);display:flex;align-items:center;justify-content:center;z-index:2147482000;padding:14px;";
+  modal.innerHTML =
+    '<section class="bookset-dialog" role="dialog" aria-modal="true" aria-label="Personalizează ' + product.nume + '">' +
+    '<button type="button" class="bookset-close" aria-label="Închide">×</button>' +
+    '<p class="eyebrow">ACDmixArt · Set Cărți</p><h2>' + product.nume + '</h2>' +
+    '<div class="bookset-photo-grid">' + (product.poze || []).map((src,i) => '<img src="' + src + '" alt="' + product.nume + ' – fotografia ' + (i+1) + '" loading="lazy">').join("") + '</div>' +
+    '<p class="bookset-intro">Alege produsele individual sau una dintre variantele de set. Prețurile sunt păstrate exact.</p>' +
+    '<div class="bookset-price-list"><h3>Prețuri individuale</h3>' + individual.map(item => '<div><span>' + item[0] + '</span><strong>' + item[1] + ' lei</strong></div>').join("") + '</div>' +
+    '<fieldset class="bookset-mode"><legend>Alege cum dorești să comanzi</legend>' +
+    '<label><input type="radio" name="bookset-mode" value="individual" checked> Produse individuale</label>' +
+    '<label><input type="radio" name="bookset-mode" value="mini"> Set Mini – 2 cărți · 80 lei</label>' +
+    '<label><input type="radio" name="bookset-mode" value="maxim"> Set Maxim – 4 cărți · 150 lei</label></fieldset>' +
+    '<div class="bookset-individual-options"><h3>Selectează produsele individuale</h3><div class="bookset-check-grid">' +
+    individual.map((item,i) => '<label><input type="checkbox" data-individual-index="' + i + '"><span>' + item[0] + '</span><strong>' + item[1] + ' lei</strong></label>').join("") +
+    '</div></div>' +
+    '<div class="bookset-bundle-options" hidden><h3 class="bookset-bundle-heading">Alege cărțile incluse</h3><p class="bookset-bundle-hint"></p><div class="bookset-check-grid">' +
+    bookTypes.map((name,i) => '<label><input type="checkbox" data-book-index="' + i + '"><span>' + name + '</span></label>').join("") +
+    '</div><p class="bookset-included"><strong>Incluse automat:</strong> cutie personalizată, carioci cu etichetă și breloc.</p></div>' +
+    '<p class="bookset-total" aria-live="polite"></p><p class="bookset-error" role="alert" hidden></p>' +
+    '<button type="button" class="bookset-add add-cart">Adaugă în coș</button></section>';
+  document.body.appendChild(modal);
+  const modes = [...modal.querySelectorAll('input[name="bookset-mode"]')];
+  const individualWrap = modal.querySelector(".bookset-individual-options");
+  const bundleWrap = modal.querySelector(".bookset-bundle-options");
+  const individualChecks = [...modal.querySelectorAll("[data-individual-index]")];
+  const bookChecks = [...modal.querySelectorAll("[data-book-index]")];
+  const total = modal.querySelector(".bookset-total");
+  const error = modal.querySelector(".bookset-error");
+  const selectedMode = () => modal.querySelector('input[name="bookset-mode"]:checked')?.value || "individual";
+  const fmt = amount => new Intl.NumberFormat("ro-RO", { maximumFractionDigits: 2 }).format(amount) + " lei";
+  function update() {
+    const mode = selectedMode();
+    individualWrap.hidden = mode !== "individual";
+    bundleWrap.hidden = mode === "individual";
+    const count = bookChecks.filter(box => box.checked).length;
+    const limit = mode === "mini" ? 2 : 4;
+    bookChecks.forEach(box => { box.disabled = mode !== "individual" && count >= limit && !box.checked; });
+    if (mode === "individual") {
+      const chosen = individualChecks.filter(box => box.checked);
+      const sum = chosen.reduce((acc,box) => acc + individual[Number(box.dataset.individualIndex)][1],0);
+      total.textContent = "Total: " + fmt(sum * qty) + (chosen.length ? " · " + fmt(sum) + " / set" : " · Selectează cel puțin un produs.");
+    } else {
+      modal.querySelector(".bookset-bundle-heading").textContent = mode === "mini" ? "Set Mini – alege 2 cărți" : "Set Maxim – alege 4 cărți";
+      modal.querySelector(".bookset-bundle-hint").textContent = "Selectează exact " + limit + " tipuri de cărți. Prețul setului rămâne fix.";
+      total.textContent = "Total: " + fmt((mode === "mini" ? 80 : 150) * qty) + " · " + count + " / " + limit + " cărți selectate";
+    }
+    error.hidden = true;
   }
-
-  document.querySelectorAll("[data-open-kids-package]").forEach(button => {
-    button.addEventListener("click", () => {
-      packageType = button.dataset.openKidsPackage;
-      const current = config[packageType];
-      boxes().forEach(input => { input.checked = false; input.disabled = false; });
-      document.getElementById("personalizeModal")?.setAttribute("hidden", "");
-      document.getElementById("packageBuilderModalTitle").textContent = current.name + " – alege " + current.count + " cărți";
-      introEl.textContent = "Selectează exact " + current.count + " cărți. Prețul pachetului rămâne fix.";
-      updateChoices();
-      modal.hidden = false;
-    });
-  });
-  choices.addEventListener("change", updateChoices);
-  closeButton?.addEventListener("click", closeModal);
-  modal.querySelector("[data-close-package-builder]")?.addEventListener("click", closeModal);
-  document.addEventListener("keydown", event => { if (event.key === "Escape") closeModal(); });
-
-  addButton.addEventListener("click", () => {
-    const selectedBooks = boxes().filter(input => input.checked).map(input => input.value);
-    const current = config[packageType];
-    if (selectedBooks.length !== current.count) return;
-    cart.push({
-      id: "pachet-copii-" + Date.now(),
-      nume: current.name,
-      categorie: "Pachete personalizabile pentru copii",
-      pret: current.price,
-      quantity: 1,
-      personalizare: {
-        tip: "pachetCopii",
-        carti: selectedBooks,
-        include: ["Cutie personalizată", "Carioci cu etichetă personalizată", "Breloc"]
-      }
-    });
+  modes.forEach(input => input.addEventListener("change", update));
+  [...individualChecks,...bookChecks].forEach(input => input.addEventListener("change", update));
+  modal.querySelector(".bookset-close").addEventListener("click", () => modal.remove());
+  modal.addEventListener("click", event => { if (event.target === modal) modal.remove(); });
+  update();
+  modal.querySelector(".bookset-add").addEventListener("click", () => {
+    const mode = selectedMode();
+    let unitPrice = 0, selection = [], name = product.nume;
+    if (mode === "individual") {
+      const chosen = individualChecks.filter(box => box.checked).map(box => individual[Number(box.dataset.individualIndex)]);
+      if (!chosen.length) { error.textContent = "Selectează cel puțin un produs."; error.hidden = false; return; }
+      selection = chosen.map(item => ({nume:item[0],pret:item[1]}));
+      unitPrice = chosen.reduce((sum,item) => sum + item[1],0);
+      name += " – produse individuale";
+    } else {
+      const chosenBooks = bookChecks.filter(box => box.checked).map(box => bookTypes[Number(box.dataset.bookIndex)]);
+      const needed = mode === "mini" ? 2 : 4;
+      if (chosenBooks.length !== needed) { error.textContent = "Selectează exact " + needed + " cărți pentru această variantă."; error.hidden = false; return; }
+      unitPrice = mode === "mini" ? 80 : 150;
+      selection = chosenBooks;
+      name += mode === "mini" ? " – Set Mini" : " – Set Maxim";
+    }
+    cart.push({...product,nume:name,pret:unitPrice,quantity:qty,personalizare:{tip:"setCarti",varianta:mode === "individual" ? "Produse individuale" : mode === "mini" ? "Set Mini" : "Set Maxim",produse:selection,include:mode === "individual" ? [] : ["Cutie personalizată","Carioci cu etichetă personalizată","Breloc personalizat"]}});
     renderCart();
-    closeModal();
+    modal.remove();
     openCart();
   });
-})();
- 
-
-/* Produse pentru copii disponibile separat, cu selecție și cantități independente */
-(function initIndividualKidsProducts() {
-  const section = document.querySelector(".individual-kids-products");
-  if (!section) return;
-  const checks = [...section.querySelectorAll("[data-individual-product]")];
-  const totalEl = section.querySelector("#individualKidsTotal");
-  const addButton = section.querySelector("#addIndividualKidsProducts");
-  const moneyLabel = amount => new Intl.NumberFormat("ro-RO", { maximumFractionDigits: 2 }).format(amount) + " lei";
-  function update() {
-    let total = 0, selected = 0;
-    checks.forEach(check => {
-      const quantity = check.closest(".individual-kids-item").querySelector("[data-quantity]");
-      quantity.disabled = !check.checked;
-      const qty = Math.max(1, Math.floor(Number(quantity.value) || 1));
-      if (check.checked) { selected++; total += Number(check.dataset.price) * qty; }
-    });
-    totalEl.textContent = "Total selectat: " + moneyLabel(total);
-    addButton.disabled = selected === 0;
-  }
-  checks.forEach(check => {
-    check.addEventListener("change", update);
-    check.closest(".individual-kids-item").querySelector("[data-quantity]").addEventListener("input", update);
-  });
-  addButton.addEventListener("click", () => {
-    const selected = checks.filter(check => check.checked);
-    if (!selected.length) return;
-    selected.forEach(check => {
-      const quantity = Math.max(1, Math.floor(Number(check.closest(".individual-kids-item").querySelector("[data-quantity]").value) || 1));
-      cart.push({
-        id: "produs-copii-" + check.value.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
-        nume: check.value, categorie: "Produse personalizate pentru copii",
-        pret: Number(check.dataset.price), quantity
-      });
-      check.checked = false;
-      check.closest(".individual-kids-item").querySelector("[data-quantity]").value = "1";
-    });
-    update(); renderCart(); openCart();
-  });
-  update();
-})();
+}
 
 /* =========================
    COȘ
@@ -6020,6 +6014,8 @@ function renderCart() {
             ? `<p>Format: ${item.personalizare.format}<br>Personaje: ${item.personalizare.personaje} (incluse 1–2, suplimentare: ${item.personalizare.personajeSuplimentare})<br>Ținute de meserie: ${item.personalizare.tinuteProfesie ? "Da (+30 lei)" : "Nu"}<br>Mașină: ${item.personalizare.masina ? "Da (+15 lei)" : "Nu"}<br>Motocicletă: ${item.personalizare.motocicleta ? "Da (+15 lei)" : "Nu"}<br>Animal de companie: ${item.personalizare.animalCompanie ? "Da (+15 lei)" : "Nu"}<br>Detalii: ${item.personalizare.detalii || "Nespecificate"}</p>`
             : item.personalizare?.tip === "topper"
             ? `<p>Variantă: ${item.personalizare.varianta}<br>Tematică: ${item.personalizare.tematica}<br>Nume: ${item.personalizare.nume}<br>Vârstă: ${item.personalizare.varsta || "Nespecificată"}<br>Caricatură: ${item.personalizare.personaje} ${item.personalizare.personaje === 1 ? "personaj" : "personaje"} (+${money(item.personalizare.pretCaricatura)})<br>Alte detalii: ${item.personalizare.detalii || "Nespecificate"}</p>`
+            : item.personalizare?.tip === "setCarti"
+            ? `<p><strong>Variantă:</strong> ${item.personalizare.varianta}<br><strong>Produse alese:</strong> ${item.personalizare.produse.map(entry => typeof entry === "string" ? entry : entry.nume + " (" + money(entry.pret) + ")").join("<br>")}${item.personalizare.include.length ? "<br><strong>Incluse:</strong> " + item.personalizare.include.join(", ") : ""}</p>`
             : item.personalizare?.tip === "pachetCopii"
             ? `<p><strong>Cărți alese:</strong><br>${item.personalizare.carti.join("<br>")}<br><strong>Incluse:</strong> ${item.personalizare.include.join(", ")}</p>`
             : item.personalizare?.tip === "componentaPachet"
@@ -6098,7 +6094,9 @@ if (cartWhatsapp) {
     let message = getACDMixArtGreeting() + " Doresc să plasez o comandă ACDmixArt:\n\n";
     cart.forEach((item, index) => {
       message += `${index + 1}. ${item.nume}\nCantitate: ${item.quantity || 1}\nPreț/buc.: ${money(item.pret)}\nSubtotal: ${money(item.pret * (item.quantity || 1))}\n`;
-      if (item.personalizare?.tip === "pachetCopii") {
+      if (item.personalizare?.tip === "setCarti") {
+        message += `Variantă: ${item.personalizare.varianta}\nProduse alese: ${item.personalizare.produse.map(entry => typeof entry === "string" ? entry : entry.nume + " (" + money(entry.pret) + ")").join(", ")}\n${item.personalizare.include.length ? "Incluse: " + item.personalizare.include.join(", ") + "\n" : ""}`;
+      } else if (item.personalizare?.tip === "pachetCopii") {
         message += `Cărți alese: ${item.personalizare.carti.join(", ")}\\nIncluse: ${item.personalizare.include.join(", ")}\\n`;
       } else if (item.personalizare?.tip === "componentaPachet") {
         message += `Selectat din constructorul de pachete.\\n`;
