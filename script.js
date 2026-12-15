@@ -4812,6 +4812,17 @@ function renderCategoryFolders() {
   }).join("");
 }
 
+
+function renderProductPrice(product) {
+  if (product.categorie === "Set Cărți") {
+    return '<div class="bookset-card-prices"><span>Produse individuale: <strong>5–45 lei</strong></span><span>Set Mini: <strong>80 lei</strong></span><span>Set Maxim: <strong>150 lei</strong></span></div>';
+  }
+  if (product.pretVechi) {
+    return '<p class="product-promotion" style="display:inline-block;margin:0 0 5px;padding:4px 9px;border-radius:12px;background:#fce7eb;color:#9b334c;font-size:12px;font-weight:700;">PROMOȚIE până la ' + product.promotiePanaLa + '</p><p class="product-price" id="price-' + product.id + '"><span style="color:#777;text-decoration:line-through;font-size:.9em;margin-right:7px;">' + money(product.pretVechi) + '</span><strong style="color:#b33a55;">' + money(unitPriceForQuantity(product, 1)) + ' / buc.</strong></p>';
+  }
+  return '<p class="product-price" id="price-' + product.id + '">' + money(unitPriceForQuantity(product, 1)) + ' / buc.</p>';
+}
+
 function renderProducts() {
   if (!grila) return;
 
@@ -4877,7 +4888,7 @@ function renderProducts() {
             <span id="desc-full-${product.id}" hidden>${descrierePersonalizare(product)}</span>
           </p>
           ${descrierePersonalizare(product).trim().split(/\s+/).length > 3 ? `<button type="button" class="description-toggle" aria-expanded="false" onclick="toggleProductDescription(${product.id}, this)">Vezi mai mult</button>` : ""}
-          ${product.categorie === "Set Cărți" ? '<div class="bookset-card-prices"><span>Produse individuale: <strong>5–45 lei</strong></span><span>Set Mini: <strong>80 lei</strong></span><span>Set Maxim: <strong>150 lei</strong></span></div>' : (${product.pretVechi ? `<p class="product-promotion" style="display:inline-block;margin:0 0 5px;padding:4px 9px;border-radius:12px;background:#fce7eb;color:#9b334c;font-size:12px;font-weight:700;">PROMOȚIE până la ${product.promotiePanaLa}</p><p class="product-price" id="price-${product.id}"><span style="color:#777;text-decoration:line-through;font-size:.9em;margin-right:7px;">${money(product.pretVechi)}</span><strong style="color:#b33a55;">${money(unitPriceForQuantity(product, 1))} / buc.</strong></p>` : `<p class="product-price" id="price-${product.id}">${money(unitPriceForQuantity(product, 1))} / buc.</p>`})}
+          ${renderProductPrice(product)}
           ${isPhotoMagnet(product) ? '<p class="product-minimum-order">' + minimumQuantityMessage(product) + '</p>' : ""}
           ${Array.isArray(product.tarifeCantitate) ? `<p class="product-tier-prices" style="font-size:13px;line-height:1.5;margin:4px 0 10px;">1–49 buc.: 2,50 lei/buc.<br>50–100 buc.: 2 lei/buc.<br>Peste 100 buc.: 1,70 lei/buc.</p>` : ""}
           <div class="product-quantity">
