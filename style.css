@@ -6093,3 +6093,33 @@ section.personalize-modal-dialog .order-form .order-form-actions .order-add-to-c
 .individual-kids-footer{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:16px;padding-top:14px;border-top:1px solid #eee2de;font-weight:700}
 .individual-kids-footer button:disabled{opacity:.5;cursor:not-allowed}
 @media(max-width:640px){.individual-kids-grid{grid-template-columns:1fr}.individual-kids-footer{align-items:stretch;flex-direction:column}.individual-kids-footer button{width:100%}}
+
+
+/* Categoria Set Cărți */
+.bookset-card-prices{display:grid;gap:4px;margin:8px 0 12px;padding:11px 13px;border:1px solid #eadbd7;border-radius:12px;background:#fffaf8;color:#756b66;font-size:13px;line-height:1.45}
+.bookset-card-prices strong{color:#946875}
+.bookset-customizer-modal[hidden]{display:none}
+.bookset-dialog{position:relative;width:min(760px,100%);max-height:94vh;overflow:auto;background:#fffdfb;border-radius:20px;padding:clamp(18px,3vw,28px);box-shadow:0 24px 80px rgba(0,0,0,.25);color:#51443f}
+.bookset-close{position:absolute;right:13px;top:8px;border:0;background:transparent;font-size:32px;color:#756b66;cursor:pointer}
+.bookset-dialog h2{font-family:"Cormorant Garamond",serif;font-size:30px;margin:4px 38px 14px 0}
+.bookset-photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 18px}
+.bookset-photo-grid img{display:block;width:100%;height:125px;object-fit:contain;background:#fff;border:1px solid #eee3df;border-radius:9px;cursor:zoom-in}
+.bookset-intro{line-height:1.6;color:#756b66}
+.bookset-price-list{padding:14px 16px;border:1px solid #eadbd7;border-radius:13px;background:#fff;margin:14px 0}
+.bookset-price-list h3,.bookset-individual-options h3,.bookset-bundle-options h3{margin:0 0 9px;font-size:17px}
+.bookset-price-list>div{display:flex;justify-content:space-between;gap:14px;padding:5px 0;border-bottom:1px solid #f1e9e6;font-size:14px}
+.bookset-price-list>div:last-child{border:0}
+.bookset-price-list strong{white-space:nowrap;color:#946875}
+.bookset-mode{display:grid;gap:10px;margin:16px 0;padding:14px;border:1px solid #eadbd7;border-radius:13px}
+.bookset-mode legend{font-weight:700;padding:0 5px}
+.bookset-mode label{display:flex;align-items:center;gap:9px;padding:9px;border-radius:9px;background:#fff;cursor:pointer}
+.bookset-mode input,.bookset-check-grid input{accent-color:#a97983}
+.bookset-check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bookset-check-grid label{display:flex;align-items:flex-start;gap:8px;padding:11px;border:1px solid #eee3df;border-radius:10px;background:#fff;cursor:pointer;font-size:13px;line-height:1.4}
+.bookset-check-grid label strong{margin-left:auto;white-space:nowrap;color:#946875}
+.bookset-bundle-hint{font-size:13px;color:#756b66}
+.bookset-included{padding:12px;border-radius:10px;background:#f7f1ed;color:#635751;font-size:13px;line-height:1.5}
+.bookset-total{font-size:20px;font-weight:700;color:#946875;margin:18px 0 10px}
+.bookset-error{color:#b00020;font-weight:600}
+.bookset-add{width:100%;padding:14px;border:0;border-radius:9px;background:#B77E88;color:white;font-weight:700;cursor:pointer;font-size:16px}
+@media(max-width:620px){.bookset-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bookset-photo-grid img{height:135px}.bookset-check-grid{grid-template-columns:1fr}.bookset-dialog{padding:20px 14px}}
