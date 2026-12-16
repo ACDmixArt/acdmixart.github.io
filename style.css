@@ -6703,3 +6703,106 @@ input:focus,textarea:focus,select:focus{border-color:#c7a15a!important;box-shado
   background:#c7a15a!important;
   color:#2d0610!important;
 }
+
+
+/* NOUA IDENTITATE ACDmixArt — bordo satin, prună și vișiniu */
+:root{
+  --acdm-burgundy:#570D29;
+  --acdm-burgundy-dark:#310817;
+  --acdm-plum:#741B3D;
+  --acdm-gold:#C7A15A;
+  --acdm-ivory:#FFF9F1;
+}
+.site-header,
+header.site-header{
+  background:linear-gradient(110deg,#310817 0%,#570D29 58%,#741B3D 100%)!important;
+}
+.site-footer,footer{
+  background:linear-gradient(120deg,#310817,#570D29 65%,#741B3D)!important;
+}
+.personalize-section,
+#personalizare,
+#personalizeModal .personalize-section{
+  background:linear-gradient(145deg,#310817 0%,#570D29 58%,#741B3D 100%)!important;
+}
+.christmas-feature{
+  background:linear-gradient(145deg,#310817 0%,#570D29 58%,#741B3D 100%)!important;
+}
+.button,.add-cart,.bookset-add,
+.order-form-actions .button,
+#productsGrid .add-cart,.product-card .add-cart{
+  background:#570D29!important;
+  border-color:#C7A15A!important;
+  color:#FFF9F1!important;
+}
+.button:hover,.add-cart:hover,.bookset-add:hover,
+#productsGrid .add-cart:hover,.product-card .add-cart:hover{
+  background:#310817!important;
+}
+.filter.active,.filter:hover,.filter-btn.active,.filter-btn:hover,
+#filters.filters .filter-btn.active,#filters.filters .filter-btn.active:hover{
+  background:#570D29!important;
+  color:#FFF9F1!important;
+  border-color:#C7A15A!important;
+}
+.filter,.filter-btn,#filters.filters .filter-btn,
+#filters.filters .filter-btn:hover{
+  background:#FFF9F1!important;
+  color:#570D29!important;
+  border-color:rgba(199,161,90,.72)!important;
+}
+.back-to-folders,.category-folder-open{
+  color:#570D29!important;
+  border-color:#C7A15A!important;
+}
+.back-to-folders:hover{
+  background:#570D29!important;
+  color:#FFF9F1!important;
+}
+.category-folder-card,.product-card,
+.product-card .product-info{
+  background:#FFF9F1!important;
+  border-color:rgba(199,161,90,.62)!important;
+}
+.category-folder-name,.product-name,
+.product-title,.product-card h3{
+  color:#570D29!important;
+}
+.product-price,.bookset-total,
+.bookset-price-list strong,.bookset-check-grid label strong{
+  color:#956b2f!important;
+}
+.product-favorite{
+  color:#570D29!important;
+  border-color:rgba(199,161,90,.72)!important;
+}
+.product-favorite.is-favorite{
+  background:#570D29!important;
+  color:#FFF9F1!important;
+  border-color:#C7A15A!important;
+}
+.favorite-count,#openFavorites.favorites-active{
+  background:#C7A15A!important;
+  color:#310817!important;
+}
+.order-policy-intro .order-policy-thanks,
+.order-policy-intro .order-policy-thanks *,
+.order-policy-card .order-policy-thanks{
+  color:#570D29!important;
+  -webkit-text-fill-color:#570D29!important;
+}
+.personalize-modal-close,.quick-hours-close,
+.bookset-close,.cart-panel .close{
+  background:#570D29!important;
+  color:#FFF9F1!important;
+  border-color:#C7A15A!important;
+}
+.quick-hours-message{
+  background:#570D29!important;
+  color:#FFF9F1!important;
+  border-color:#C7A15A!important;
+}
+#personalizeModal .personalize-section .order-form-actions .button{
+  color:#310817!important;
+  -webkit-text-fill-color:#310817!important;
+}
