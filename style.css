@@ -6316,3 +6316,84 @@ h1 em,.hero h1 em,.hero-calligraphy-emphasis{color:#6b1a2c!important}
 .order-policy-floral::before,.order-policy-floral::after,
 .order-policy-card .policy-floral::before,.order-policy-card .policy-floral::after{display:none!important;content:none!important}
 #concurs-lansare::before,#concurs-lansare::after{content:""!important;display:block!important;width:44px!important;height:56px!important;border:2px solid #c7a15a!important;border-radius:48% 48% 50% 50%!important;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.7),transparent 22%),linear-gradient(135deg,#7a2035,#2d0610)!important;font-size:0!important;color:transparent!important;box-shadow:inset -4px -5px 8px rgba(0,0,0,.2)!important}
+
+
+/* Finisaj cromatic general: text lizibil + toate ferestrele în paleta grena/ivory/auriu */
+.personalize-section{color:#fff8eb!important}
+.personalize-section h1,.personalize-section h2,.personalize-section h3,
+.personalize-section legend,.personalize-section label,
+.personalize-section .order-section-heading h2{color:#f7e8d0!important}
+.personalize-section p,.personalize-section .order-section-heading p,
+.personalize-section .custom-model-fields p{color:#ead9d0!important}
+.personalize-section .eyebrow,.personalize-section .order-section-heading .eyebrow{color:#dfbd78!important}
+.personalize-section .custom-model-fields{background:rgba(255,248,235,.08)!important;border-color:rgba(199,161,90,.5)!important}
+.personalize-section .custom-model-fields h3{color:#e5c77f!important}
+.personalize-section .reference-image-preview{background:rgba(255,248,235,.08)!important;border-color:rgba(199,161,90,.5)!important}
+.personalize-section .order-policy-acknowledgement{background:#f4eadb!important;color:#49343a!important;border-color:#c7a15a!important}
+.personalize-section .order-policy-acknowledgement strong{color:#4a0b1b!important}
+.personalize-section .order-form-actions .button{background:#c7a15a!important;color:#2d0610!important;border-color:#f0d99f!important}
+.personalize-section .order-form-actions .order-add-to-cart{background:#fff8eb!important;color:#4a0b1b!important;border-color:#c7a15a!important}
+.personalize-section .order-summary{background:#fff8eb!important;color:#382126!important;border:1px solid #c7a15a!important}
+.personalize-section .order-summary *{color:#382126!important}
+.personalize-section input,.personalize-section select,.personalize-section textarea{background:#fffdf8!important;color:#382126!important;border:1px solid #d5bd8d!important}
+.personalize-section input::placeholder,.personalize-section textarea::placeholder{color:#8a7777!important}
+.personalize-section select:disabled{background:#e8dfd7!important;color:#76666a!important}
+
+/* Categoriile: înlocuim ilustrația florală cu globuri discrete */
+.category-folder-info{
+ background-color:#f4eadb!important;
+ background-image:
+ radial-gradient(ellipse 17px 22px at 7% 66%,#6b1a2c 0 70%,#c7a15a 73% 78%,transparent 82%),
+ radial-gradient(ellipse 13px 18px at 7% 66%,rgba(255,255,255,.55),transparent 52%),
+ radial-gradient(ellipse 15px 20px at 93% 35%,#b58a43 0 70%,#e0c47e 73% 80%,transparent 84%),
+ radial-gradient(ellipse 11px 15px at 93% 35%,rgba(255,255,255,.62),transparent 55%),
+ linear-gradient(145deg,#fffaf1 0%,#efe1cf 100%)!important;
+ background-size:100% 100%!important;
+ background-repeat:no-repeat!important;
+ border-top:1px solid rgba(199,161,90,.55)!important;
+}
+.category-folder-info:before,.category-folder-info:after{content:"";position:absolute;z-index:0;display:block;width:9px;height:7px;border:1px solid #c7a15a;border-bottom:0;border-radius:4px 4px 0 0;pointer-events:none}
+.category-folder-info:before{left:calc(7% - 4px);top:calc(66% - 25px)}
+.category-folder-info:after{right:calc(7% - 4px);top:calc(35% - 23px)}
+.category-folder-name{color:#4a0b1b!important}
+.category-folder-count{color:#80684c!important}
+
+/* Ferestre, popup-uri, coș și configuratoare — suprafețe ivory, contur auriu, text grena */
+.personalize-modal-backdrop,.quick-hours-backdrop,.overlay{background:rgba(28,4,11,.76)!important;backdrop-filter:blur(5px)}
+.personalize-modal-dialog,.personalize-modal-dialog .personalize-section,
+.quick-hours-dialog,.bookset-dialog,.cart-panel,.modal,.modal-content,
+.cart-drawer,.quick-hours-popup,.order-summary-modal{
+ background:linear-gradient(145deg,#fffdf8 0%,#f1e5d5 100%)!important;
+ color:#382126!important;border:1px solid #c7a15a!important;
+ box-shadow:0 22px 65px rgba(30,4,12,.32)!important;
+}
+.personalize-modal-dialog h1,.personalize-modal-dialog h2,.personalize-modal-dialog h3,
+.quick-hours-dialog h2,.bookset-dialog h2,.cart-panel h2,.modal h2,.modal-content h2{
+ color:#4a0b1b!important
+}
+.personalize-modal-dialog p,.quick-hours-dialog p,.bookset-dialog p,
+.cart-panel p,.modal p,.modal-content p{color:#66575a!important}
+.personalize-modal-close,.quick-hours-close,.bookset-close,.cart-panel .close{
+ background:#4a0b1b!important;color:#fff8eb!important;border:1px solid #c7a15a!important
+}
+.quick-hours-eyebrow{color:#9b743a!important}
+.quick-hours-row{border-color:rgba(199,161,90,.45)!important;color:#4a0b1b!important}
+.quick-hours-row strong{color:#8d672f!important}
+.quick-hours-message{background:#4a0b1b!important;color:#fff8eb!important;border:1px solid #c7a15a!important}
+.bookset-price-list,.bookset-mode,.bookset-included,.bookset-check-grid label,
+.bookset-photo-grid img{background:#fffaf1!important;border-color:#d6bd8b!important;color:#4b3036!important}
+.bookset-mode legend,.bookset-price-list h3,.bookset-individual-options h3,
+.bookset-bundle-options h3{color:#4a0b1b!important}
+.cart-row{border-color:rgba(199,161,90,.4)!important;color:#4a0b1b!important}
+.cart-bottom{border-color:rgba(199,161,90,.5)!important}
+input,textarea,select{accent-color:#4a0b1b}
+input:focus,textarea:focus,select:focus{border-color:#c7a15a!important;box-shadow:0 0 0 3px rgba(199,161,90,.2)!important}
+.site-footer *{color:#f8efdf}
+.site-footer a,.site-footer .footer-opening-hours strong{color:#e2c47f!important}
+@media(max-width:700px){
+ .personalize-section{background:linear-gradient(145deg,#2d0610,#4a0b1b)!important}
+ .personalize-section h1,.personalize-section h2,.personalize-section h3,
+ .personalize-section label,.personalize-section legend{color:#f7e8d0!important}
+ .personalize-section p{color:#ead9d0!important}
+ .category-folder-info{background-color:#f4eadb!important}
+}
