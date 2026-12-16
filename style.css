@@ -6671,3 +6671,47 @@ body .quick-access a{color:#4a0b1b!important}
  border-color:#c7a15a!important;
 }
 input,select,textarea,button{accent-color:#c7a15a}
+
+
+/* CATALOG — filtrele și nota de comandă în paleta ACDmixArt */
+#filters.filters .filter-btn,
+#filters.filters .filter-btn:not(.active){
+ background:#ffffff!important;
+ background-image:none!important;
+ color:#4a0b1b!important;
+ -webkit-text-fill-color:#4a0b1b!important;
+ border:1px solid #c7a15a!important;
+ box-shadow:0 2px 8px rgba(45,6,16,.06)!important;
+}
+#filters.filters .filter-btn.active,
+#filters.filters .filter-btn.active:hover,
+#filters.filters .filter-btn[aria-pressed="true"]{
+ background:#4a0b1b!important;
+ background-image:none!important;
+ color:#ffffff!important;
+ -webkit-text-fill-color:#ffffff!important;
+ border:1px solid #c7a15a!important;
+ box-shadow:0 4px 12px rgba(45,6,16,.16)!important;
+}
+#filters.filters .filter-btn:hover{
+ background:#f7f3f4!important;
+ color:#4a0b1b!important;
+ border-color:#c7a15a!important;
+}
+.site-minimum-order,.minimum-order-note{
+ background:#ffffff!important;
+ background-image:none!important;
+ color:#4a0b1b!important;
+ -webkit-text-fill-color:#4a0b1b!important;
+ border:1px solid #c7a15a!important;
+}
+.site-minimum-order strong,.minimum-order-note strong,
+.site-minimum-order b,.minimum-order-note b{
+ color:#4a0b1b!important;
+ -webkit-text-fill-color:#4a0b1b!important;
+}
+.back-to-folders{
+ background:#ffffff!important;
+ color:#4a0b1b!important;
+ border:1px solid #c7a15a!important;
+}
