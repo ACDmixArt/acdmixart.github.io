@@ -505,3 +505,78 @@ closePersonalizeModal();
   color:#310817!important;
   border:1px solid #FFF0C8!important;
 }
+
+
+/* FIX FINAL CONTRAST FORMULAR PERSONALIZARE INLINE + MODAL */
+#personalizare{
+  background:linear-gradient(145deg,#310817 0%,#570D29 62%,#741B3D 100%)!important;
+  color:#FFF9F1!important;
+}
+#personalizare .eyebrow,
+#personalizare > div > p.eyebrow,
+#personalizare label:not(.order-policy-acknowledgement){
+  color:#E7C982!important;
+  -webkit-text-fill-color:#E7C982!important;
+  opacity:1!important;
+}
+#personalizare h1,
+#personalizare h2,
+#personalizare h3,
+#personalizare #personalizeModalTitle{
+  color:#FFF9F1!important;
+  -webkit-text-fill-color:#FFF9F1!important;
+  opacity:1!important;
+  text-shadow:none!important;
+}
+#personalizare p:not(.eyebrow),
+#personalizare .order-policy-acknowledgement,
+#personalizare .order-policy-acknowledgement span,
+#personalizare .order-policy-acknowledgement label,
+#personalizare .form-hint,
+#personalizare small{
+  color:#FFF9F1!important;
+  -webkit-text-fill-color:#FFF9F1!important;
+  opacity:1!important;
+}
+#personalizare .order-policy-acknowledgement strong,
+#personalizare strong,
+#personalizare b{
+  color:#E7C982!important;
+  -webkit-text-fill-color:#E7C982!important;
+}
+#personalizare .order-policy-acknowledgement{
+  background:rgba(255,249,241,.07)!important;
+  border:1px solid rgba(231,201,130,.45)!important;
+}
+#personalizare .order-form label{
+  color:#E7C982!important;
+  -webkit-text-fill-color:#E7C982!important;
+}
+#personalizare select,
+#personalizare input:not([type="checkbox"]),
+#personalizare textarea{
+  background:#FFFFFF!important;
+  color:#310817!important;
+  -webkit-text-fill-color:#310817!important;
+  border:1px solid #C7A15A!important;
+  opacity:1!important;
+}
+#personalizare select:disabled{
+  background:#F5F1EC!important;
+  color:#715E63!important;
+  -webkit-text-fill-color:#715E63!important;
+  opacity:1!important;
+}
+#personalizare input[type="checkbox"]{
+  accent-color:#C7A15A!important;
+  opacity:1!important;
+}
+#personalizare .button,
+#personalizare button[type="submit"],
+#personalizare .order-form-actions button{
+  background:linear-gradient(135deg,#F1D58C 0%,#C7A15A 100%)!important;
+  color:#310817!important;
+  -webkit-text-fill-color:#310817!important;
+  border:1px solid #FFF0C8!important;
+  opacity:1!important;
+}
