@@ -7373,27 +7373,15 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 
 
-/* Galerie mărită pentru tabloul de Crăciun + confirmare avans vizibilă */
-(function(){
-  function initChristmasGallery(){
-    const gallery=document.querySelector('.christmas-feature-gallery');
-    if(gallery && !gallery.dataset.zoomReady){
-      gallery.dataset.zoomReady='1';
-      gallery.querySelectorAll('img').forEach((img)=>{
-        img.tabIndex=0; img.setAttribute('role','button'); img.setAttribute('aria-label','Mărește fotografia: '+(img.alt||'Tablou de Crăciun'));
-        const open=()=>{
-          const overlay=document.createElement('div'); overlay.className='christmas-image-viewer'; overlay.setAttribute('role','dialog'); overlay.setAttribute('aria-modal','true'); overlay.setAttribute('aria-label','Fotografie mărită');
-          const large=document.createElement('img'); large.src=img.src; large.alt=img.alt;
-          const close=document.createElement('button'); close.type='button'; close.className='christmas-image-viewer-close'; close.setAttribute('aria-label','Închide fotografia'); close.textContent='×';
-          overlay.append(large,close); document.body.appendChild(overlay); document.body.style.overflow='hidden';
-          const done=()=>{overlay.remove();document.body.style.overflow='';document.removeEventListener('keydown',keys);};
-          const keys=e=>{if(e.key==='Escape')done();}; close.addEventListener('click',done); overlay.addEventListener('click',e=>{if(e.target===overlay)done();}); document.addEventListener('keydown',keys); close.focus();
-        };
-        img.addEventListener('click',open); img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
-      });
-    }
-    const ack=document.getElementById('orderPolicyAcknowledged');
-    if(ack){ack.required=true;const label=ack.closest('.order-policy-acknowledgement');if(label){label.hidden=false;label.style.setProperty('display','flex','important');}}
+
+/* Comandă tablou de Crăciun: confirmarea avansului este obligatorie */
+window.orderChristmasTable = function(){
+  const acknowledgement=document.getElementById("christmasAdvanceAcknowledged");
+  if(!acknowledgement || !acknowledgement.checked){
+    alert("Te rog să bifezi acordul pentru plata avansului de 50% și livrarea fără ramburs.");
+    acknowledgement?.focus();
+    return;
   }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initChristmasGallery);else initChristmasGallery();
-})();
+  const message="Bună! Doresc să comand tabloul de Crăciun personalizat, la prețul de 180 lei. Confirm că am citit și sunt de acord cu plata unui avans de 50% înainte de realizare și cu faptul că produsele nu se expediază cu plata ramburs.";
+  window.open("https://wa.me/40742059730?text="+encodeURIComponent(message),"_blank","noopener");
+};
