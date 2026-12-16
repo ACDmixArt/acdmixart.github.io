@@ -6806,3 +6806,75 @@ header.site-header{
   color:#310817!important;
   -webkit-text-fill-color:#310817!important;
 }
+
+
+/* Dosarele colecțiilor — alb curat și dimensiuni mai generoase pe mobil */
+.products-grid.category-folders-grid{
+  gap:24px!important;
+}
+.category-folder-card{
+  background:#FFFFFF!important;
+  background-image:none!important;
+  border:1px solid rgba(199,161,90,.62)!important;
+  border-radius:22px!important;
+  padding:9px!important;
+  box-shadow:0 9px 26px rgba(49,8,23,.075),inset 0 0 0 1px rgba(255,255,255,.9)!important;
+}
+.category-folder-cover{
+  aspect-ratio:1 / 1!important;
+  margin:0!important;
+  border-radius:15px!important;
+  background:#FFFFFF!important;
+}
+.category-folder-cover.folder-cover-empty{
+  background:#FFFFFF!important;
+}
+.category-folder-info{
+  background:#FFFFFF!important;
+  background-image:none!important;
+  border-top:1px solid rgba(199,161,90,.28)!important;
+  border-radius:0 0 14px 14px!important;
+  padding:17px 13px 15px!important;
+  gap:7px!important;
+}
+.category-folder-name{
+  color:#570D29!important;
+  font-size:clamp(21px,2vw,25px)!important;
+}
+.category-folder-count{
+  color:#80684c!important;
+  font-size:11px!important;
+}
+.category-folder-open{
+  width:40px!important;
+  height:40px!important;
+  background:#FFFFFF!important;
+  color:#570D29!important;
+  border:1px solid #C7A15A!important;
+}
+@media(max-width:900px){
+  .products-grid.category-folders-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:17px!important;
+  }
+  .category-folder-card{
+    padding:8px!important;
+    border-radius:20px!important;
+  }
+  .category-folder-cover{
+    aspect-ratio:.88 / 1!important;
+    border-radius:13px!important;
+  }
+  .category-folder-info{
+    padding:15px 10px 13px!important;
+    gap:6px!important;
+  }
+  .category-folder-name{
+    font-size:clamp(20px,4.8vw,24px)!important;
+    line-height:1.08!important;
+  }
+  .category-folder-count{
+    font-size:10px!important;
+    letter-spacing:.06em!important;
+  }
+}
