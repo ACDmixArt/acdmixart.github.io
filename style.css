@@ -6228,3 +6228,84 @@ input:focus,textarea:focus,select:focus{border-color:#c7a15a!important;box-shado
 .christmas-feature{background:radial-gradient(ellipse at 50% 0%,rgba(199,161,90,.16),transparent 48%),linear-gradient(145deg,#2d0610 0%,#4a0b1b 48%,#21040b 100%)!important}
 .launch-contest{background:radial-gradient(circle at 8% 10%,rgba(199,161,90,.13),transparent 24%),linear-gradient(135deg,#2d0610 0%,#4a0b1b 55%,#21040b 100%)!important}
 .order-policy-ornaments span:nth-child(1),.order-policy-ornaments span:nth-child(3){background:radial-gradient(circle at 32% 25%,rgba(255,255,255,.72),transparent 22%),linear-gradient(135deg,#6b1429,#2d0610 75%)!important}
+
+
+/* ACDmixArt — uniformizare completă temă Crăciun 2026 */
+:root{
+ --burgundy:#4a0b1b!important;--burgundy-dark:#2d0610!important;
+ --cream:#f8f3ea!important;--paper:#fffdf8!important;--gold:#c7a15a!important;
+ --ink:#382126!important;--muted:#75666a!important;
+}
+html,body{background:#f8f3ea!important;color:#382126!important}
+.site-header{background:#2d0610!important;border-color:#c7a15a!important}
+.site-header .logo,.site-header .logo-script,.site-header .logo-subtitle,
+.site-header nav a,.site-header .header-icon,.site-header .cart-button{color:#f8efdf!important}
+.site-header .logo-script{ text-shadow:0 1px 12px rgba(199,161,90,.16)!important}
+.site-header .logo-subtitle{color:#e2c47f!important}
+.site-header .header-icon{border-color:rgba(226,196,127,.55)!important}
+.hero,.dius-intro,.about-section,.featured-section,.catalog-section,
+.order-section,.inline-order-access{background:linear-gradient(145deg,#fbf7ef 0%,#f0e5d9 100%)!important}
+.dius-intro{border-color:rgba(199,161,90,.42)!important}
+.dius-intro-image-wrap{background:#fffdf8!important;border-color:#c7a15a!important;box-shadow:0 16px 42px rgba(45,6,16,.12)!important}
+.dius-intro-image-caption{color:#4a0b1b!important;border-color:#c7a15a!important}
+.dius-intro-copy .eyebrow,.dius-intro-copy h2 span,.dius-intro-signature,
+.dius-intro-signature span{color:#8f5b69!important}
+.dius-intro-copy h2{color:#3b2028!important}
+.dius-intro-copy>p:not(.eyebrow):not(.dius-intro-signature){color:#6c5d5e!important}
+.about-section h2,.about-section h2 strong,.about-section>h2{color:#4a0b1b!important}
+.about-section p:not(.eyebrow){color:#6c5d5e!important}
+.eyebrow,.dius-intro-copy .eyebrow{color:#a27c3f!important}
+h1 em,.hero h1 em,.hero-calligraphy-emphasis{color:#6b1a2c!important}
+.section-heading h2,.featured-heading h2{color:#4a0b1b!important}
+.category-folder-card{background:#fffdf8!important;border-color:rgba(199,161,90,.62)!important;box-shadow:0 8px 24px rgba(45,6,16,.08)!important}
+.category-folder-tab{background:#e8d7b6!important;border-color:#c7a15a!important}
+.category-folder-cover{background:linear-gradient(135deg,#eee1ca,#f8f3ea)!important}
+.category-folder-info{background:linear-gradient(135deg,#fffdf8,#f2e7d8)!important;border-top:1px solid rgba(199,161,90,.4)!important}
+.category-folder-name{color:#4a0b1b!important}
+.category-folder-count{color:#826c57!important}
+.category-folder-open{color:#4a0b1b!important;border:1px solid #c7a15a!important}
+.back-to-folders{background:#fffdf8!important;color:#4a0b1b!important;border-color:#c7a15a!important}
+.back-to-folders:hover{background:#4a0b1b!important;color:#fff8eb!important}
+.order-policy-card,.order-policy{background:linear-gradient(135deg,#fffdf8,#f1e6d9)!important;border-color:rgba(199,161,90,.6)!important}
+.order-policy-intro h2,.order-policy-intro h2,
+.order-policy-card h2{color:#4a0b1b!important}
+.order-policy-intro p,.order-policy-card p{color:#65585a!important}
+.order-policy-intro .order-policy-thanks{color:#8b5966!important}
+.order-policy-acknowledgement{background:#f5eee3!important;border:1px solid #d5bd8d!important;border-left:5px solid #b18a49!important;color:#55464a!important}
+.order-policy-acknowledgement strong{color:#4a0b1b!important}
+.order-policy-acknowledgement input[type=checkbox]{accent-color:#4a0b1b!important}
+.personalize-section{background:linear-gradient(135deg,#2d0610,#4a0b1b)!important;color:#fff8eb!important}
+.personalize-section .eyebrow{color:#e2c47f!important}
+.personalize-modal-dialog,.personalize-modal-dialog .personalize-section{background:#fffdf8!important;color:#382126!important}
+.personalize-modal-dialog .personalize-section .eyebrow{color:#9a743b!important}
+.personalize-modal-dialog .order-policy-acknowledgement{background:#f5eee3!important;border-color:#d5bd8d!important;border-left-color:#b18a49!important;color:#55464a!important}
+.personalize-modal-dialog .order-policy-acknowledgement strong{color:#4a0b1b!important}
+.personalize-modal-dialog .order-policy-acknowledgement input[type=checkbox]{accent-color:#4a0b1b!important}
+.personalize-modal-dialog .order-form-actions .button,.personalize-modal-dialog .order-form .button{background:#4a0b1b!important;color:#fff8eb!important;border:1px solid #c7a15a!important}
+.personalize-modal-dialog .order-form-actions .order-add-to-cart{background:#c7a15a!important;color:#2d0610!important}
+.order-form input,.order-form select,.order-form textarea{background:#fffdf8!important;color:#382126!important;border:1px solid #d8c8ae!important}
+.order-form label{color:inherit!important}
+.button,.add-cart,.bookset-add,.order-form-actions .button{background:#4a0b1b!important;color:#fff8eb!important;border:1px solid #c7a15a!important}
+.button:hover,.add-cart:hover,.bookset-add:hover{background:#2d0610!important}
+.order-form-actions .order-add-to-cart{background:#c7a15a!important;color:#2d0610!important;border-color:#c7a15a!important}
+.quick-access{background:rgba(255,253,248,.97)!important;border-color:rgba(199,161,90,.65)!important}
+.quick-access a{color:#6d3444!important}
+.quick-access a:hover,.quick-access a:focus-visible{background:#f1e5d5!important}
+.quick-access .quick-divider{background:rgba(199,161,90,.55)!important}
+.site-footer,footer{background:#2d0610!important;color:#f8efdf!important;border-color:#c7a15a!important}
+.site-footer h2,.site-footer h3,.site-footer p,footer p{color:#f8efdf!important}
+.site-footer a,footer a{color:#e2c47f!important}
+.footer-opening-hours strong{color:#f8efdf!important}
+.trust-item{background:#fffdf8!important;border-color:rgba(199,161,90,.45)!important}
+.trust-icon{background:#4a0b1b!important;color:#e2c47f!important}
+.trust-item strong{color:#4a0b1b!important}
+.product-card,.bookset-dialog,.cart-panel{background:#fffdf8!important;border-color:rgba(199,161,90,.5)!important}
+.product-name,.bookset-dialog h2{color:#4a0b1b!important}
+.product-price,.bookset-total,.bookset-price-list strong,.bookset-check-grid label strong{color:#8b672e!important}
+.filter{background:#fffdf8!important;border-color:#c7a15a!important;color:#4a0b1b!important}
+.filter.active,.filter:hover{background:#4a0b1b!important;color:#fff8eb!important}
+@media(max-width:680px){
+ .site-header{background:#2d0610!important}
+ .dius-intro,.about-section,.hero,.featured-section{background:linear-gradient(145deg,#fbf7ef,#f0e5d9)!important}
+ .order-policy-intro h2{color:#4a0b1b!important}
+}
