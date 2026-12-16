@@ -6569,3 +6569,105 @@ body .quick-access a{color:#4a0b1b!important}
 .category-folder-cover{
   border-bottom:1px solid rgba(199,161,90,.55)!important;
 }
+
+
+/* ELIMINARE ACCENTELE VERZI ȘI ROZ — inclusiv configuratoare și ferestre */
+:root{
+ --green:#4a0b1b!important;
+ --sage:#4a0b1b!important;
+ --pink:#4a0b1b!important;
+ --rose:#4a0b1b!important;
+ --blush:#ffffff!important;
+ --muted-green:#4a0b1b!important;
+ --success:#4a0b1b!important;
+ accent-color:#c7a15a!important;
+}
+.personalize-modal-dialog,
+.personalize-modal-dialog .modal-content,
+.personalize-modal-dialog .personalize-section,
+.personalize-modal-dialog .option-card,
+.personalize-modal-dialog .form-group,
+.personalize-modal-dialog .form-section,
+.personalize-modal-dialog .summary,
+.personalize-modal-dialog .total-box{
+ background:#ffffff!important;
+ background-image:none!important;
+ color:#4a0b1b!important;
+ border-color:#c7a15a!important;
+}
+.personalize-modal-dialog *,
+.personalize-modal-dialog label,
+.personalize-modal-dialog p,
+.personalize-modal-dialog strong,
+.personalize-modal-dialog span,
+.personalize-modal-dialog small,
+.personalize-modal-dialog h1,
+.personalize-modal-dialog h2,
+.personalize-modal-dialog h3,
+.personalize-modal-dialog h4{
+ color:#4a0b1b!important;
+ -webkit-text-fill-color:#4a0b1b!important;
+}
+.personalize-modal-dialog input:not([type=checkbox]):not([type=radio]),
+.personalize-modal-dialog select,
+.personalize-modal-dialog textarea{
+ background:#ffffff!important;
+ color:#4a0b1b!important;
+ -webkit-text-fill-color:#4a0b1b!important;
+ border:1px solid #c7a15a!important;
+}
+.personalize-modal-dialog input[type=checkbox],
+.personalize-modal-dialog input[type=radio]{
+ accent-color:#c7a15a!important;
+}
+.personalize-modal-dialog button,
+.personalize-modal-dialog .button,
+.personalize-modal-dialog .add-cart,
+.personalize-modal-dialog button[type=submit]{
+ background:linear-gradient(135deg,#f1d58c,#c7a15a)!important;
+ color:#4a0b1b!important;
+ -webkit-text-fill-color:#4a0b1b!important;
+ border:1px solid #c7a15a!important;
+}
+.personalize-modal-dialog .total,
+.personalize-modal-dialog .total-price,
+.personalize-modal-dialog .price-total,
+.personalize-modal-dialog [class*="total"]{
+ color:#4a0b1b!important;
+ -webkit-text-fill-color:#4a0b1b!important;
+}
+.personalize-modal-dialog .selected,
+.personalize-modal-dialog .active,
+.personalize-modal-dialog [aria-checked="true"]{
+ background:#ffffff!important;
+ border-color:#c7a15a!important;
+ color:#4a0b1b!important;
+}
+.product-card .product-price,
+#productsGrid .product-price,
+.product-card .product-description,
+#productsGrid .product-description{
+ color:#4a0b1b!important;
+ -webkit-text-fill-color:#4a0b1b!important;
+}
+.product-card .add-cart,
+#productsGrid .add-cart,
+.product-card .product-quantity button,
+#productsGrid .product-quantity button{
+ background:linear-gradient(135deg,#f1d58c,#c7a15a)!important;
+ color:#4a0b1b!important;
+ -webkit-text-fill-color:#4a0b1b!important;
+ border-color:#c7a15a!important;
+}
+.product-card .product-quantity,
+#productsGrid .product-quantity{
+ background:#ffffff!important;
+ border-color:#c7a15a!important;
+}
+.product-card .product-favorite,
+#productsGrid .product-favorite{
+ background:#ffffff!important;
+ color:#4a0b1b!important;
+ border-color:#c7a15a!important;
+}
+input,select,textarea,button{accent-color:#c7a15a}
