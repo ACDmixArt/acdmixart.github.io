@@ -7007,3 +7007,32 @@ p#siteMinimumOrder.site-minimum-order{
   -webkit-text-fill-color:#4a0b1b!important;
   border:1px solid #a98542!important;
 }
+
+
+/* HOTFIX 2026-12-17 — butoanele formularului de personalizare */
+#personalizeModal .personalize-modal-dialog #orderForm .order-form-actions button,
+#personalizeModal .personalize-modal-dialog #orderForm .order-form-actions button.button,
+#personalizeModal .personalize-modal-dialog #orderForm .order-form-actions .order-add-to-cart,
+#personalizeModal .personalize-modal-dialog #orderForm button[type="submit"],
+#personalizeModal .personalize-modal-dialog #orderForm button[name="orderAction"]{
+  background:#4a0b1b!important;background-color:#4a0b1b!important;background-image:none!important;
+  color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;
+  border:1px solid #c7a15a!important;opacity:1!important;visibility:visible!important;
+  text-shadow:none!important;box-shadow:0 4px 12px rgba(45,6,16,.14)!important;
+}
+#personalizeModal .personalize-modal-dialog #orderForm .order-form-actions button:hover,
+#personalizeModal .personalize-modal-dialog #orderForm .order-form-actions button:focus{
+  background:#2d0610!important;background-color:#2d0610!important;
+  color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;
+}
+#personalizeModal .personalize-modal-dialog #orderForm .order-policy-acknowledgement{
+  background:#ffffff!important;background-color:#ffffff!important;border:1px solid #c7a15a!important;
+}
+#personalizeModal .personalize-modal-dialog #orderForm .order-policy-acknowledgement,
+#personalizeModal .personalize-modal-dialog #orderForm .order-policy-acknowledgement *{
+  color:#4a0b1b!important;-webkit-text-fill-color:#4a0b1b!important;opacity:1!important;
+}
+#personalizeModal .personalize-modal-dialog #orderForm .order-summary,
+#personalizeModal .personalize-modal-dialog #orderForm #orderSummary{
+  background:#ffffff!important;background-color:#ffffff!important;border:1px solid #c7a15a!important;
+}
