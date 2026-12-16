@@ -6521,3 +6521,51 @@ body .quick-access a{color:#4a0b1b!important}
   background-image:none!important;
  }
 }
+
+
+/* CATEGORII / FOLDERE — alb curat, text bordo, contur auriu */
+.products-grid.category-folders-grid .category-folder-card,
+.category-folder-card{
+  background:#ffffff!important;
+  background-image:none!important;
+  border:1px solid #c7a15a!important;
+  border-radius:26px!important;
+  box-shadow:0 6px 20px rgba(45,6,16,.07)!important;
+  overflow:hidden!important;
+}
+.products-grid.category-folders-grid .category-folder-info,
+.category-folder-info{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  background-image:none!important;
+  border-top:1px solid rgba(199,161,90,.55)!important;
+  color:#4a0b1b!important;
+}
+.category-folder-name,
+.category-folder-info h3,
+.category-folder-info h4{
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+}
+.category-folder-count,
+.category-folder-info p,
+.category-folder-info span,
+.category-folder-info strong{
+  color:#76552a!important;
+  -webkit-text-fill-color:#76552a!important;
+}
+.category-folder-tab{
+  background:#ffffff!important;
+  border-color:#c7a15a!important;
+}
+.products-grid.category-folders-grid .category-folder-open,
+.category-folder-open{
+  background:linear-gradient(135deg,#f1d58c,#c7a15a)!important;
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+  border:1px solid #c7a15a!important;
+  box-shadow:0 3px 10px rgba(45,6,16,.12)!important;
+}
+.category-folder-cover{
+  border-bottom:1px solid rgba(199,161,90,.55)!important;
+}
