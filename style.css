@@ -7195,3 +7195,37 @@ input::placeholder,textarea::placeholder{
   color:#E7C982!important;
   -webkit-text-fill-color:#E7C982!important;
 }
+
+
+/* CARDURILE PRODUSELOR RECOMANDATE — alb curat, textul existent păstrat */
+#creatii-recomandate.featured-section{
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
+#creatii-recomandate .featured-grid{
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
+#creatii-recomandate .featured-grid > *,
+#creatii-recomandate .featured-grid .product-card,
+#creatii-recomandate .featured-grid .featured-card{
+  background:#FFFFFF!important;
+  background-image:none!important;
+  border-color:rgba(199,161,90,.62)!important;
+}
+#creatii-recomandate .featured-grid .product-info,
+#creatii-recomandate .featured-grid .featured-card-info{
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
+/* Nu schimbăm culorile textelor din carduri: păstrăm bordo și maro deja stabilite. */
+#creatii-recomandate .featured-grid .product-name,
+#creatii-recomandate .featured-grid h3{
+  color:#570D29!important;
+  -webkit-text-fill-color:#570D29!important;
+}
+#creatii-recomandate .featured-grid p,
+#creatii-recomandate .featured-grid .product-description{
+  color:#49343A!important;
+  -webkit-text-fill-color:#49343A!important;
+}
