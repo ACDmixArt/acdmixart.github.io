@@ -7144,3 +7144,54 @@ input::placeholder,textarea::placeholder{
   padding-top:58px!important;
   padding-bottom:58px!important;
 }
+
+
+/* FIX CONTRAST — formularul real de personalizare (#personalizare) */
+#personalizare{
+  background:linear-gradient(145deg,#310817 0%,#570D29 58%,#741B3D 100%)!important;
+  color:#FFF9F1!important;
+}
+#personalizare > div,
+#personalizare > div *{
+  opacity:1!important;
+}
+#personalizare .eyebrow,
+#personalizare > div > .eyebrow{
+  color:#E7C982!important;
+  -webkit-text-fill-color:#E7C982!important;
+  opacity:1!important;
+}
+#personalizare h1,
+#personalizare h2,
+#personalizare h3,
+#personalizare #personalizeModalTitle{
+  color:#FFF9F1!important;
+  -webkit-text-fill-color:#FFF9F1!important;
+  opacity:1!important;
+  text-shadow:none!important;
+}
+#personalizare p,
+#personalizare label,
+#personalizare legend,
+#personalizare .form-hint,
+#personalizare .field-hint,
+#personalizare small{
+  color:#F3E8D8!important;
+  -webkit-text-fill-color:#F3E8D8!important;
+  opacity:1!important;
+}
+#personalizare strong,
+#personalizare b{
+  color:#E7C982!important;
+  -webkit-text-fill-color:#E7C982!important;
+}
+#personalizare .order-policy-acknowledgement,
+#personalizare .order-policy-acknowledgement *{
+  color:#F3E8D8!important;
+  -webkit-text-fill-color:#F3E8D8!important;
+  opacity:1!important;
+}
+#personalizare .order-policy-acknowledgement strong{
+  color:#E7C982!important;
+  -webkit-text-fill-color:#E7C982!important;
+}
