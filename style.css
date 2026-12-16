@@ -7126,3 +7126,21 @@ input::placeholder,textarea::placeholder{
   opacity:1!important;
 }
 .quick-access a{color:#570D29!important;-webkit-text-fill-color:#570D29!important}
+
+
+/* Fundal alb în spatele folderelor și al creațiilor recomandate */
+#catalog.catalog-section,
+.catalog-section,
+#creatii-recomandate.featured-section,
+.featured-section{
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
+#catalog.catalog-section{
+  padding-top:42px!important;
+  padding-bottom:42px!important;
+}
+#creatii-recomandate.featured-section{
+  padding-top:58px!important;
+  padding-bottom:58px!important;
+}
