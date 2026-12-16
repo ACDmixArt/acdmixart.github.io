@@ -4217,10 +4217,8 @@ const products = [
     id: 363,
     nume: "Invitație cununie civilă – fundă neagră",
     categorie: "Nuntă",
-    pret: 6.5,
-    pretVechi: 7.5,
-    promotiePanaLa: "30 noiembrie 2026",
-    descriere: "PROMOȚIE până la 30 noiembrie 2026: 6,50 lei/bucată, redus de la 7,50 lei. Invitație elegantă pentru cununia civilă, cu ramă neagră, hârtie texturată și fundă decorativă personalizată. Se personalizează cu numele mirilor, data și detaliile evenimentului. Prețul promoțional este per bucată.",
+    pret: 7.5,
+    descriere: "Invitație elegantă pentru cununia civilă, cu ramă neagră, hârtie texturată și fundă decorativă personalizată. Se personalizează cu numele mirilor, data și detaliile evenimentului.",
     poze: [
       "images/products/invitatie-cununie-civila-1.jpg",
       "images/products/invitatie-cununie-civila-2.jpg",
