@@ -7002,3 +7002,127 @@ header.site-header{
     line-height:1.05!important;
   }
 }
+
+
+/* AUDIT GENERAL DE CONTRAST — text lizibil pe toate suprafețele deschise */
+:root{
+  --text-burgundy:#570D29;
+  --text-body:#49343A;
+  --text-muted:#715E63;
+  --brand-gold-dark:#956B2F;
+}
+/* Suprafețe deschise: text implicit închis, inclusiv span/em moștenite */
+.hero,.catalog-section,.featured-section,.dius-intro,.about-section,
+.order-policy,.order-policy-card,#inlineOrderAccess,
+.product-card,.category-folder-card,.category-folder-info{
+  color:var(--text-body)!important;
+}
+.hero :is(p,li,label,small,.hero-text),
+.catalog-section :is(p,li,label,small),
+.featured-section :is(p,li,label,small),
+.dius-intro :is(p,li,label,small),
+.about-section :is(p,li,label,small),
+.order-policy :is(p,li,label,small),
+.order-policy-card :is(p,li,label,small),
+#inlineOrderAccess :is(p,li,label,small,span),
+.product-card :is(p,li,label,small,.product-description),
+.category-folder-card :is(p,li,label,small){
+  color:var(--text-body)!important;
+  -webkit-text-fill-color:var(--text-body)!important;
+  opacity:1!important;
+}
+.hero :is(h1,h2,h3,h4),
+.catalog-section :is(h1,h2,h3,h4),
+.featured-section :is(h1,h2,h3,h4),
+.dius-intro :is(h1,h2,h3,h4),
+.about-section :is(h1,h2,h3,h4),
+.order-policy :is(h1,h2,h3,h4),
+.order-policy-card :is(h1,h2,h3,h4),
+#inlineOrderAccess :is(h1,h2,h3,h4),
+.product-card :is(h1,h2,h3,h4),
+.category-folder-card :is(h1,h2,h3,h4){
+  color:var(--text-burgundy)!important;
+  -webkit-text-fill-color:var(--text-burgundy)!important;
+  opacity:1!important;
+}
+:is(.hero,.catalog-section,.featured-section,.dius-intro,.about-section,.order-policy,.order-policy-card,#inlineOrderAccess) .eyebrow,
+:is(.hero,.catalog-section,.featured-section,.dius-intro,.about-section,.order-policy,.order-policy-card,#inlineOrderAccess) .product-category{
+  color:var(--brand-gold-dark)!important;
+  -webkit-text-fill-color:var(--brand-gold-dark)!important;
+  opacity:1!important;
+}
+/* Eliminăm rozul vechi din texte de accent și linkuri pe fundal deschis */
+.hero-calligraphy-emphasis,.hero h1 em,h1 em,
+.dius-intro-copy h2 span,.dius-intro-signature,
+.dius-intro-signature span,.about-section .dius-intro-signature{
+  color:var(--text-burgundy)!important;
+  -webkit-text-fill-color:var(--text-burgundy)!important;
+}
+.hero a:not(.button),.catalog-section a:not(.button),
+.featured-section a:not(.button),.dius-intro a:not(.button),
+.about-section a:not(.button),#inlineOrderAccess a:not(.button){
+  color:var(--text-burgundy)!important;
+}
+/* Secțiunea de comandă inline: toate textele vizibile pe alb */
+#inlineOrderAccess,
+#inlineOrderAccess .order-section-heading,
+#inlineOrderAccess #personalizeInlinePlaceholder{
+  background:#FFFFFF!important;
+  background-image:none!important;
+  color:var(--text-burgundy)!important;
+}
+#inlineOrderAccess *:not(button):not(input):not(select):not(textarea):not(svg):not(path){
+  text-shadow:none!important;
+}
+#inlineOrderAccess .order-section-heading :is(h1,h2,h3,p,span),
+#inlineOrderAccess #personalizeInlinePlaceholder :is(p,span,label,small,strong,em){
+  color:var(--text-body)!important;
+  -webkit-text-fill-color:var(--text-body)!important;
+  opacity:1!important;
+}
+#inlineOrderAccess .order-section-heading .eyebrow{
+  color:var(--brand-gold-dark)!important;
+  -webkit-text-fill-color:var(--brand-gold-dark)!important;
+}
+#inlineOrderAccess .order-section-heading :is(h1,h2,h3){
+  color:var(--text-burgundy)!important;
+  -webkit-text-fill-color:var(--text-burgundy)!important;
+}
+/* Zone intenționat închise: text deschis, cu contrast puternic */
+.personalize-section,#personalizeModal .personalize-section,.christmas-feature{
+  color:#FFF9F1!important;
+}
+.personalize-section :is(h1,h2,h3,h4,legend),
+#personalizeModal .personalize-section :is(h1,h2,h3,h4,legend),
+.christmas-feature :is(h1,h2,h3,h4){
+  color:#FFF9F1!important;
+  -webkit-text-fill-color:#FFF9F1!important;
+  opacity:1!important;
+}
+.personalize-section :is(p,li,label,small),
+#personalizeModal .personalize-section :is(p,li,label,small),
+.christmas-feature :is(p,li,label,small){
+  color:#F3E8D8!important;
+  -webkit-text-fill-color:#F3E8D8!important;
+  opacity:1!important;
+}
+.personalize-section .eyebrow,
+#personalizeModal .personalize-section .eyebrow,
+.christmas-feature .eyebrow{
+  color:#E7C982!important;
+  -webkit-text-fill-color:#E7C982!important;
+}
+/* Formulare, controale și texte secundare */
+input,select,textarea{
+  color:#382126!important;
+}
+input::placeholder,textarea::placeholder{
+  color:#806B6B!important;
+  opacity:1!important;
+}
+.product-description,.trust-item small,.category-folder-count{
+  color:#715E63!important;
+  -webkit-text-fill-color:#715E63!important;
+  opacity:1!important;
+}
+.quick-access a{color:#570D29!important;-webkit-text-fill-color:#570D29!important}
