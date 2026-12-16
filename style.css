@@ -6309,3 +6309,10 @@ h1 em,.hero h1 em,.hero-calligraphy-emphasis{color:#6b1a2c!important}
  .dius-intro,.about-section,.hero,.featured-section{background:linear-gradient(145deg,#fbf7ef,#f0e5d9)!important}
  .order-policy-intro h2{color:#4a0b1b!important}
 }
+
+
+/* Elimină ultimele ornamente florale decorative rămase din tema veche */
+.order-policy-floral,.order-policy-card .policy-floral,
+.order-policy-floral::before,.order-policy-floral::after,
+.order-policy-card .policy-floral::before,.order-policy-card .policy-floral::after{display:none!important;content:none!important}
+#concurs-lansare::before,#concurs-lansare::after{content:""!important;display:block!important;width:44px!important;height:56px!important;border:2px solid #c7a15a!important;border-radius:48% 48% 50% 50%!important;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.7),transparent 22%),linear-gradient(135deg,#7a2035,#2d0610)!important;font-size:0!important;color:transparent!important;box-shadow:inset -4px -5px 8px rgba(0,0,0,.2)!important}
