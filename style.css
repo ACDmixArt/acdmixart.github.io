@@ -7084,3 +7084,37 @@ p#siteMinimumOrder.site-minimum-order{
 .christmas-advance-ack span{display:block;color:#4a0b1b}
 .christmas-feature .christmas-feature-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
 @media(max-width:760px){.christmas-feature-gallery .christmas-gallery-zoom img{height:190px}.christmas-feature-gallery .christmas-gallery-zoom:last-child{grid-column:1/-1;width:calc(50% - 5px);justify-self:center}.christmas-advance-ack{font-size:12px;padding:12px}}
+
+
+/* Bara flotantă de acces rapid: bordo cu text și pictograme albe */
+.quick-access{
+  background:#4a0b1b!important;
+  background-color:#4a0b1b!important;
+  border:1px solid #c7a15a!important;
+  box-shadow:0 6px 22px rgba(35,5,15,.24)!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+}
+.quick-access a,
+.quick-access a:visited,
+.quick-access a:hover,
+.quick-access a:focus-visible{
+  color:#ffffff!important;
+}
+.quick-access a:hover,
+.quick-access a:focus-visible{
+  background:rgba(255,255,255,.14)!important;
+}
+.quick-access svg,
+.quick-access a:nth-child(2) svg,
+.quick-access a.quick-hours-link svg{
+  color:#ffffff!important;
+  fill:currentColor!important;
+  stroke:currentColor!important;
+}
+.quick-access a:nth-child(2) svg,
+.quick-access a.quick-hours-link svg{
+  fill:none!important;
+}
+.quick-access .quick-social-dot{fill:#ffffff!important;}
+.quick-access .quick-divider{background:rgba(255,255,255,.48)!important;}
