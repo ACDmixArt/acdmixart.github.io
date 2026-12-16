@@ -6864,3 +6864,46 @@ p#siteMinimumOrder.site-minimum-order{
   -webkit-text-fill-color:#4a0b1b!important;
   border:1px solid #c7a15a!important;
 }
+
+
+/* CARDURI PRODUSE — înlocuiește bordo-ul cu alb, păstrează auriul */
+#productsGrid .product-card{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  background-image:none!important;
+  border:1px solid #c7a15a!important;
+  box-shadow:0 8px 22px rgba(45,6,16,.07)!important;
+}
+#productsGrid .product-card .product-info{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  color:#4a0b1b!important;
+}
+#productsGrid .product-card .product-info h3,
+#productsGrid .product-card .product-name{
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+}
+#productsGrid .product-card .product-description,
+#productsGrid .product-card .product-description span,
+#productsGrid .product-card .product-minimum-order,
+#productsGrid .product-card .product-tier-prices{
+  color:#51434a!important;
+  -webkit-text-fill-color:#51434a!important;
+}
+#productsGrid .product-card .product-price,
+#productsGrid .product-card .product-price strong,
+#productsGrid .product-card .product-promotion,
+#productsGrid .product-card .product-promotion strong{
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+}
+#productsGrid .product-card .product-price span[style]{
+  color:#766b6e!important;
+  -webkit-text-fill-color:#766b6e!important;
+}
+#productsGrid .product-card .description-toggle{
+  color:#76552a!important;
+  -webkit-text-fill-color:#76552a!important;
+  text-decoration-color:#c7a15a!important;
+}
