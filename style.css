@@ -7118,3 +7118,43 @@ p#siteMinimumOrder.site-minimum-order{
 }
 .quick-access .quick-social-dot{fill:#ffffff!important;}
 .quick-access .quick-divider{background:rgba(255,255,255,.48)!important;}
+
+
+/* Galerie Crăciun: afișează explicit toate cele 3 fotografii */
+.christmas-feature-gallery{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:12px!important;
+  width:100%!important;
+}
+.christmas-feature-gallery>a.christmas-gallery-zoom{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  grid-column:auto!important;
+  visibility:visible!important;
+  opacity:1!important;
+}
+.christmas-feature-gallery>a.christmas-gallery-zoom img{
+  display:block!important;
+  width:100%!important;
+  height:clamp(210px,28vw,360px)!important;
+  object-fit:cover!important;
+}
+@media(max-width:760px){
+  .christmas-feature-gallery{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:10px!important;
+  }
+  .christmas-feature-gallery>a.christmas-gallery-zoom,
+  .christmas-feature-gallery>a.christmas-gallery-zoom:last-child{
+    display:block!important;
+    width:100%!important;
+    grid-column:auto!important;
+    justify-self:stretch!important;
+  }
+  .christmas-feature-gallery>a.christmas-gallery-zoom img{
+    width:100%!important;
+    height:190px!important;
+  }
+}
