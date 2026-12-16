@@ -6451,3 +6451,22 @@ html,body{background:#fff!important;color:#382126!important}
 .quick-access a{color:#6d3444!important}
 footer,.site-footer{background:#2d0610!important;color:#fff9f1!important;border-top:1px solid #c7a15a!important}
 @media(max-width:680px){.site-header{background:linear-gradient(110deg,#2d0610,#570d29)!important}}
+
+
+/* LOGO HEADER — wordmark ACDmixArt vizibil, alb */
+.site-header a.logo,
+.site-header a.logo .logo-script,
+.site-header a.logo .logo-script span,
+.site-header a.logo .logo-script::first-letter{
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+  opacity:1!important;
+  visibility:visible!important;
+  text-shadow:0 1px 8px rgba(0,0,0,.18)!important;
+}
+.site-header a.logo .logo-subtitle{
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
