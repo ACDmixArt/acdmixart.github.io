@@ -6582,3 +6582,41 @@ input:focus,textarea:focus,select:focus{border-color:#c7a15a!important;box-shado
 .christmas-feature .christmas-feature-gallery img{
   border-color:#c7a15a!important;
 }
+
+
+/* FIX CONTRAST — formularul de personalizare: fără text roz */
+#personalizeModal .personalize-section,
+#personalizeModal .personalize-section *{
+  text-shadow:none!important;
+}
+#personalizeModal .personalize-section h1,
+#personalizeModal .personalize-section h2,
+#personalizeModal .personalize-section h3,
+#personalizeModal #personalizeModalTitle{
+  color:#fff8eb!important;
+  -webkit-text-fill-color:#fff8eb!important;
+}
+#personalizeModal .personalize-section p,
+#personalizeModal .personalize-section li,
+#personalizeModal .personalize-section label,
+#personalizeModal .personalize-section label span{
+  color:#f3e8d8!important;
+  -webkit-text-fill-color:#f3e8d8!important;
+}
+#personalizeModal .personalize-section .eyebrow{
+  color:#e7c982!important;
+  -webkit-text-fill-color:#e7c982!important;
+}
+#personalizeModal .personalize-section .order-policy-acknowledgement{
+  background:rgba(255,248,235,.10)!important;
+  border:1px solid rgba(231,201,130,.55)!important;
+  color:#f3e8d8!important;
+}
+#personalizeModal .personalize-section .order-policy-acknowledgement strong{
+  color:#e7c982!important;
+  -webkit-text-fill-color:#e7c982!important;
+}
+#personalizeModal .personalize-section .order-form-actions .button{
+  color:#2d0610!important;
+  -webkit-text-fill-color:#2d0610!important;
+}
