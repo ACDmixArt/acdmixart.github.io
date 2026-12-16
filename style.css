@@ -6620,3 +6620,42 @@ input:focus,textarea:focus,select:focus{border-color:#c7a15a!important;box-shado
   color:#2d0610!important;
   -webkit-text-fill-color:#2d0610!important;
 }
+
+
+/* FIX FINAL — formularul este mutat de JavaScript în placeholderul inline */
+#personalizare .eyebrow,
+#inlineOrderAccess .eyebrow{
+  color:#e7c982!important;
+  -webkit-text-fill-color:#e7c982!important;
+  opacity:1!important;
+}
+#personalizare h1,
+#personalizare h2,
+#personalizare h3,
+#personalizeModalTitle,
+#inlineOrderAccess h1,
+#inlineOrderAccess h2,
+#inlineOrderAccess h3{
+  color:#fff8eb!important;
+  -webkit-text-fill-color:#fff8eb!important;
+  opacity:1!important;
+}
+#personalizare > div > p:not(.eyebrow),
+#personalizare p:not(.eyebrow),
+#personalizare li,
+#personalizare label,
+#personalizare label span,
+#inlineOrderAccess p:not(.eyebrow){
+  color:#f3e8d8!important;
+  -webkit-text-fill-color:#f3e8d8!important;
+  opacity:1!important;
+}
+#personalizare .order-policy-acknowledgement,
+#personalizare .order-policy-acknowledgement span{
+  color:#f3e8d8!important;
+  -webkit-text-fill-color:#f3e8d8!important;
+}
+#personalizare .order-policy-acknowledgement strong{
+  color:#e7c982!important;
+  -webkit-text-fill-color:#e7c982!important;
+}
