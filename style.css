@@ -6470,3 +6470,54 @@ footer,.site-footer{background:#2d0610!important;color:#fff9f1!important;border-
   opacity:1!important;
   visibility:visible!important;
 }
+
+
+/* FUNDAL GENERAL ALB — eliminam rozul si cremul din suprafetele site-ului */
+:root{
+ --cream:#ffffff!important;
+ --paper:#ffffff!important;
+ --white:#ffffff!important;
+}
+html,body,#app,main{background:#ffffff!important}
+main>section,
+.hero,.dius-intro,.about-section,.featured-section,.catalog-section,
+.order-section,.inline-order-access,#creatii-recomandate,
+.trust-strip,.order-policy,.order-policy-card,
+.featured-heading,.section-heading,.dius-intro-copy,
+.about-content,.catalog-intro,.products-section,
+#catalog,.catalog-section .section-inner{
+ background-color:#ffffff!important;
+ background-image:none!important;
+}
+body .product-card,
+body .featured-card,
+body .about-card,
+body .order-policy-card,
+body .trust-item,
+body .product-info,
+body .featured-info{
+ background-color:#ffffff!important;
+}
+body .quick-access{background:#ffffff!important}
+body .quick-access a{color:#4a0b1b!important}
+/* Pastram zonele intentionat bordo si butoanele aurii */
+.site-header,.site-header *,
+.order-notice-bar,.christmas-feature,
+.personalize-section,#personalizare,
+.personalize-modal-dialog,.site-footer,
+.products-grid.category-folders-grid .category-folder-card,
+#productsGrid .product-card,
+.button,.button-primary,.add-cart,
+.category-folder-open,.product-quantity button,
+.filter.active,.product-favorite{
+ /* culoarea acestor elemente ramane definita de regulile lor existente */
+}
+/* Nicio tenta crem/roz pe containerele principale */
+@media(max-width:700px){
+ .hero,.dius-intro,.about-section,.featured-section,.catalog-section,
+ .order-section,.inline-order-access,#creatii-recomandate,
+ .trust-strip,.order-policy,.order-policy-card{
+  background:#ffffff!important;
+  background-image:none!important;
+ }
+}
