@@ -6668,3 +6668,38 @@ input:focus,textarea:focus,select:focus{border-color:#c7a15a!important;box-shado
   color:#4a0b1b!important;
   -webkit-text-fill-color:#4a0b1b!important;
 }
+
+
+/* CATALOG — eliminăm ultimele accente roz și verde */
+#filters.filters .filter-btn,
+#filters.filters .filter-btn:hover{
+  background:#fffdf8!important;
+  color:#4a0b1b!important;
+  border:1px solid rgba(199,161,90,.72)!important;
+  box-shadow:0 2px 8px rgba(45,6,16,.06)!important;
+}
+#filters.filters .filter-btn.active,
+#filters.filters .filter-btn.active:hover{
+  background:#4a0b1b!important;
+  color:#fff8eb!important;
+  border:1px solid #c7a15a!important;
+  box-shadow:0 4px 12px rgba(45,6,16,.14)!important;
+}
+.site-minimum-order,.minimum-order-note{
+  color:#4a0b1b!important;
+  background:#fffdf8!important;
+  border:1px solid rgba(199,161,90,.72)!important;
+}
+.product-favorite{
+  color:#4a0b1b!important;
+  border-color:rgba(199,161,90,.72)!important;
+}
+.product-favorite.is-favorite{
+  background:#4a0b1b!important;
+  color:#fff8eb!important;
+  border-color:#c7a15a!important;
+}
+.favorite-count,#openFavorites.favorites-active{
+  background:#c7a15a!important;
+  color:#2d0610!important;
+}
