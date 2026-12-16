@@ -6659,3 +6659,12 @@ input:focus,textarea:focus,select:focus{border-color:#c7a15a!important;box-shado
   color:#e7c982!important;
   -webkit-text-fill-color:#e7c982!important;
 }
+
+
+/* Mesajul de mulțumire din politica de comandă — bordo închis, contrast elegant */
+.order-policy-intro .order-policy-thanks,
+.order-policy-intro .order-policy-thanks *,
+.order-policy-card .order-policy-thanks{
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+}
