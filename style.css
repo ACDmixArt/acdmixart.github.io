@@ -6878,3 +6878,43 @@ header.site-header{
     letter-spacing:.06em!important;
   }
 }
+
+
+/* Ultimele accente roz rămase — aliniere completă la bordo satin */
+.dius-intro-copy h2 span,
+.dius-intro-signature,
+.dius-intro-signature span,
+.about-section .dius-intro-signature,
+.about-section .dius-intro-copy h2 span{
+  color:#570D29!important;
+  -webkit-text-fill-color:#570D29!important;
+}
+.filter.active,.filter:hover,.filter-btn.active,.filter-btn:hover,
+#filters .filter.active,#filters .filter-btn.active{
+  background:#570D29!important;
+  color:#FFF9F1!important;
+  border-color:#C7A15A!important;
+  box-shadow:0 4px 12px rgba(49,8,23,.16)!important;
+}
+.filter,.filter-btn,#filters .filter,#filters .filter-btn{
+  background:#FFFFFF!important;
+  color:#570D29!important;
+  border-color:rgba(199,161,90,.65)!important;
+}
+#filters .filter.active:hover,#filters .filter-btn.active:hover{
+  background:#310817!important;
+  color:#FFF9F1!important;
+}
+.order-policy-acknowledgement,
+.order-policy-note,.minimum-order-note,.catalog-notice,
+#minimumOrderNotice,.min-order-notice{
+  background:#FFFFFF!important;
+  color:#570D29!important;
+  border:1px solid rgba(199,161,90,.65)!important;
+  border-left:4px solid #C7A15A!important;
+}
+.order-policy-acknowledgement strong,
+.order-policy-note strong,.minimum-order-note strong,
+.catalog-notice strong,#minimumOrderNotice strong,.min-order-notice strong{
+  color:#570D29!important;
+}
