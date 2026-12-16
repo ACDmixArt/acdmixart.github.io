@@ -6907,3 +6907,103 @@ p#siteMinimumOrder.site-minimum-order{
   -webkit-text-fill-color:#76552a!important;
   text-decoration-color:#c7a15a!important;
 }
+
+
+/* FIX FINAL CONTRAST — fereastra Personalizare: alb, bordo și auriu */
+#personalizeModal .personalize-modal-dialog,
+#personalizeModal .personalize-modal-dialog #personalizare,
+#personalizeModal .personalize-modal-dialog #orderForm{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  background-image:none!important;
+  color:#4a0b1b!important;
+}
+#personalizeModal .personalize-modal-dialog #personalizeModalTitle,
+#personalizeModal .personalize-modal-dialog h1,
+#personalizeModal .personalize-modal-dialog h2,
+#personalizeModal .personalize-modal-dialog h3,
+#personalizeModal .personalize-modal-dialog p,
+#personalizeModal .personalize-modal-dialog label,
+#personalizeModal .personalize-modal-dialog span,
+#personalizeModal .personalize-modal-dialog strong,
+#personalizeModal .personalize-modal-dialog small,
+#personalizeModal .personalize-modal-dialog b{
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+  opacity:1!important;
+  visibility:visible!important;
+  text-shadow:none!important;
+}
+#personalizeModal .personalize-modal-dialog .eyebrow{
+  color:#8a692f!important;
+  -webkit-text-fill-color:#8a692f!important;
+  letter-spacing:.16em!important;
+}
+#personalizeModal .personalize-modal-dialog .order-form>label,
+#personalizeModal .personalize-modal-dialog .dynamic-form-fields>label,
+#personalizeModal .personalize-modal-dialog .dynamic-form-fields .field-label{
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+  font-weight:600!important;
+}
+#personalizeModal .personalize-modal-dialog input:not([type=checkbox]):not([type=radio]),
+#personalizeModal .personalize-modal-dialog select,
+#personalizeModal .personalize-modal-dialog textarea{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+  border:1px solid #c7a15a!important;
+  opacity:1!important;
+}
+#personalizeModal .personalize-modal-dialog input::placeholder,
+#personalizeModal .personalize-modal-dialog textarea::placeholder{
+  color:#766b6e!important;
+  -webkit-text-fill-color:#766b6e!important;
+  opacity:1!important;
+}
+#personalizeModal .personalize-modal-dialog .order-policy-acknowledgement{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  border:1px solid #c7a15a!important;
+  color:#4a0b1b!important;
+}
+#personalizeModal .personalize-modal-dialog .order-policy-acknowledgement *,
+#personalizeModal .personalize-modal-dialog .order-policy-acknowledgement strong{
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+}
+#personalizeModal .personalize-modal-dialog .order-summary{
+  background:#ffffff!important;
+  background-color:#ffffff!important;
+  background-image:none!important;
+  border:1px solid #c7a15a!important;
+  color:#4a0b1b!important;
+}
+#personalizeModal .personalize-modal-dialog .order-summary *,
+#personalizeModal .personalize-modal-dialog .order-summary h2,
+#personalizeModal .personalize-modal-dialog .order-summary h3,
+#personalizeModal .personalize-modal-dialog .order-summary strong,
+#personalizeModal .personalize-modal-dialog .order-summary span,
+#personalizeModal .personalize-modal-dialog .order-summary p{
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+  opacity:1!important;
+}
+#personalizeModal .personalize-modal-dialog .order-form-actions button,
+#personalizeModal .personalize-modal-dialog .order-form-actions .button,
+#personalizeModal .personalize-modal-dialog button[type=submit]{
+  background:#4a0b1b!important;
+  background-image:none!important;
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+  border:1px solid #c7a15a!important;
+  opacity:1!important;
+  box-shadow:0 4px 12px rgba(45,6,16,.12)!important;
+}
+#personalizeModal .personalize-modal-dialog .personalize-modal-close{
+  background:#c7a15a!important;
+  color:#4a0b1b!important;
+  -webkit-text-fill-color:#4a0b1b!important;
+  border:1px solid #a98542!important;
+}
