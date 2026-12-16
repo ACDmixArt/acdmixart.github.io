@@ -7074,3 +7074,13 @@ p#siteMinimumOrder.site-minimum-order{
 #orderForm label.order-policy-acknowledgement span{display:block!important;visibility:visible!important;opacity:1!important;flex:1 1 auto!important;color:#4a0b1b!important;-webkit-text-fill-color:#4a0b1b!important;}
 #orderForm label.order-policy-acknowledgement strong{color:#4a0b1b!important;-webkit-text-fill-color:#4a0b1b!important;}
 @media(max-width:680px){.christmas-image-viewer{padding:12px!important}.christmas-image-viewer img{max-width:96vw!important;max-height:84vh!important}#orderForm label.order-policy-acknowledgement{padding:13px 12px!important;font-size:12px!important;}}
+
+
+/* Tablou de Crăciun: zoom nativ pe fotografie și acord de avans clar */
+.christmas-feature-gallery .christmas-gallery-zoom{display:block;min-width:0;cursor:zoom-in;outline-offset:4px}
+.christmas-feature-gallery .christmas-gallery-zoom img{width:100%;height:clamp(230px,30vw,390px);object-fit:cover;cursor:zoom-in}
+.christmas-advance-ack{display:flex;align-items:flex-start;gap:11px;width:100%;box-sizing:border-box;margin:18px 0 14px;padding:14px 15px;border:1px solid #d6b36f;border-radius:12px;background:#fff;color:#4a0b1b;text-align:left;font-size:13px;line-height:1.55;cursor:pointer}
+.christmas-advance-ack input{flex:0 0 21px;width:21px;height:21px;margin:1px 0 0;accent-color:#4a0b1b}
+.christmas-advance-ack span{display:block;color:#4a0b1b}
+.christmas-feature .christmas-feature-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+@media(max-width:760px){.christmas-feature-gallery .christmas-gallery-zoom img{height:190px}.christmas-feature-gallery .christmas-gallery-zoom:last-child{grid-column:1/-1;width:calc(50% - 5px);justify-self:center}.christmas-advance-ack{font-size:12px;padding:12px}}
