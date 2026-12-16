@@ -6397,3 +6397,20 @@ input:focus,textarea:focus,select:focus{border-color:#c7a15a!important;box-shado
  .personalize-section p{color:#ead9d0!important}
  .category-folder-info{background-color:#f4eadb!important}
 }
+
+
+/* Uniformizare finală catalog: eliminăm rozul și verdele rămase */
+#productsGrid .add-cart,#productsGrid button.add-cart,
+.product-card .add-cart,.product-actions .add-cart{
+ background:#4a0b1b!important;color:#fff8eb!important;border:1px solid #c7a15a!important;
+ box-shadow:0 4px 12px rgba(45,6,16,.12)!important
+}
+#productsGrid .add-cart:hover,.product-card .add-cart:hover{background:#2d0610!important}
+.product-quantity{background:#fffaf1!important;border:1px solid rgba(199,161,90,.5)!important;border-radius:16px!important}
+.product-quantity button{background:#4a0b1b!important;color:#f8efdf!important;border:1px solid #c7a15a!important;border-radius:50%!important}
+.product-quantity span{color:#4a0b1b!important}
+.description-toggle{color:#7b3b4c!important}
+.product-promotion{display:none!important}
+.product-price strong[style*="b33a55"]{color:#8b672e!important}
+.filter{background:#fffdf8!important;color:#4a0b1b!important;border-color:#c7a15a!important}
+.filter.active,.filter:hover{background:#4a0b1b!important;color:#fff8eb!important;border-color:#c7a15a!important}
