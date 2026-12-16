@@ -6541,3 +6541,44 @@ input:focus,textarea:focus,select:focus{border-color:#c7a15a!important;box-shado
   header.site-header a.logo .logo-script{font-size:35px!important}
   header.site-header a.logo .logo-subtitle{font-size:7px!important;letter-spacing:.17em!important}
 }
+
+
+/* FIX CONTRAST — colecția de Crăciun pe fundal bordo */
+.christmas-feature{
+  background:linear-gradient(145deg,#2d0610 0%,#4a0b1b 58%,#5c172b 100%)!important;
+  color:#fff8eb!important;
+  border:1px solid #c7a15a!important;
+}
+.christmas-feature .christmas-kicker{
+  color:#e7c982!important;
+  opacity:1!important;
+}
+.christmas-feature h1,
+.christmas-feature h2,
+.christmas-feature #christmasFeatureTitle{
+  color:#fff8eb!important;
+  -webkit-text-fill-color:#fff8eb!important;
+  opacity:1!important;
+  text-shadow:0 2px 14px rgba(0,0,0,.18)!important;
+}
+.christmas-feature p,
+.christmas-feature .christmas-feature-description,
+.christmas-feature .christmas-feature-note{
+  color:#f3e5d7!important;
+  -webkit-text-fill-color:#f3e5d7!important;
+  opacity:1!important;
+}
+.christmas-feature .christmas-feature-price{
+  color:#e7c982!important;
+  -webkit-text-fill-color:#e7c982!important;
+  opacity:1!important;
+}
+.christmas-feature .christmas-feature-button{
+  background:linear-gradient(110deg,#f3d994,#c7a15a)!important;
+  color:#3b101b!important;
+  -webkit-text-fill-color:#3b101b!important;
+  border:1px solid #f3d994!important;
+}
+.christmas-feature .christmas-feature-gallery img{
+  border-color:#c7a15a!important;
+}
