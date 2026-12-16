@@ -6918,3 +6918,39 @@ header.site-header{
 .catalog-notice strong,#minimumOrderNotice strong,.min-order-notice strong{
   color:#570D29!important;
 }
+
+
+/* Accesul la comanda personalizată de pe pagina principală — fundal alb și text lizibil */
+#inlineOrderAccess{
+  background:#FFFFFF!important;
+  background-image:none!important;
+  color:#570D29!important;
+  border:1px solid rgba(199,161,90,.5)!important;
+  border-radius:0!important;
+}
+#inlineOrderAccess .order-section-heading{
+  background:#FFFFFF!important;
+  background-image:none!important;
+  color:#570D29!important;
+}
+#inlineOrderAccess .order-section-heading .eyebrow{
+  color:#956b2f!important;
+  -webkit-text-fill-color:#956b2f!important;
+  opacity:1!important;
+}
+#inlineOrderAccess .order-section-heading h1,
+#inlineOrderAccess .order-section-heading h2,
+#inlineOrderAccess .order-section-heading h3{
+  color:#570D29!important;
+  -webkit-text-fill-color:#570D29!important;
+  opacity:1!important;
+}
+#inlineOrderAccess .order-section-heading p:not(.eyebrow){
+  color:#49343a!important;
+  -webkit-text-fill-color:#49343a!important;
+  opacity:1!important;
+}
+#inlineOrderAccess #personalizeInlinePlaceholder{
+  background:#FFFFFF!important;
+  color:#570D29!important;
+}
