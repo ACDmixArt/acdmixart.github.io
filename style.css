@@ -7229,3 +7229,46 @@ input::placeholder,textarea::placeholder{
   color:#49343A!important;
   -webkit-text-fill-color:#49343A!important;
 }
+
+
+/* FUNDALURI CREM/BEJ ELIMINATE — alb curat pe tot site-ul */
+.hero,
+.dius-intro,
+.about-section,
+.featured-section,
+.catalog-section,
+.order-section,
+.inline-order-access,
+.order-policy,
+.order-policy-card,
+.order-policy-intro,
+.order-policy-note,
+.category-folder-card,
+.category-folder-info,
+.product-card,
+.product-info,
+.featured-card,
+.featured-card-info{
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
+/* Zonele cu carduri și secțiuni rămân albe; nu atingem suprafețele bordo intenționate. */
+.order-policy-card{
+  border-color:rgba(199,161,90,.72)!important;
+  box-shadow:0 6px 20px rgba(49,8,23,.045)!important;
+}
+.order-policy-icon{
+  background:#FFFFFF!important;
+  color:#570D29!important;
+  border:1px solid rgba(199,161,90,.65)!important;
+}
+.category-folder-info{
+  border-top:1px solid rgba(199,161,90,.42)!important;
+}
+#catalog.catalog-section,
+#creatii-recomandate.featured-section,
+#creatii-recomandate .featured-grid,
+#inlineOrderAccess{
+  background:#FFFFFF!important;
+  background-image:none!important;
+}
